@@ -1,0 +1,101 @@
+---
+ru:
+  holdings:
+    cash:
+      brokerage_cash: Денежные средства на брокерском счёте
+    destroy:
+      success: Актив удалён
+      cannot_delete: Вы не можете удалить этот актив
+    update:
+      success: Базовая стоимость сохранена.
+      error: Недопустимое значение базовой стоимости.
+    unlock_cost_basis:
+      success: Базовая стоимость разблокирована. Она может быть обновлена при следующей синхронизации.
+    remap_security:
+      success: Ценная бумага успешно обновлена.
+      security_not_found: Не удалось найти выбранную ценную бумагу.
+    reset_security:
+      success: Ценная бумага сброшена до значения провайдера.
+    sync_prices:
+      success: Рыночные данные успешно синхронизированы.
+      unavailable: Синхронизация рыночных данных недоступна для ценных бумаг в автономном режиме.
+      provider_error: Не удалось получить актуальные цены. Пожалуйста, попробуйте через несколько минут.
+    errors:
+      security_collision: "Невозможно переназначить: у вас уже есть актив для %{ticker} на %{date}."
+    cost_basis_sources:
+      manual: Установлено вручную
+      calculated: По сделкам
+      provider: От провайдера
+    cost_basis_cell:
+      unknown: "--"
+      set: Установить
+      set_cost_basis_header: "Установить базовую стоимость для %{ticker} (%{qty} акций)"
+      total_cost_basis_label: Общая базовая стоимость
+      or_per_share_label: "Или введите за акцию:"
+      per_share: за акцию
+      cancel: Отмена
+      save: Сохранить
+      overwrite_confirm_title: Перезаписать базовую стоимость?
+      overwrite_confirm_body: "Это заменит текущую базовую стоимость %{current}."
+    holding:
+      per_share: за акцию
+      shares: "%{qty} акций"
+      unknown: "--"
+      no_cost_basis: Базовая стоимость не указана
+    index:
+      average_cost: Средняя стоимость
+      holdings: Активы
+      name: Название
+      new_holding: Новая операция
+      no_holdings: Нет активов для отображения.
+      return: Общий доход
+      weight: Доля
+    missing_price_tooltip:
+      description: У этой инвестиции отсутствуют данные, и мы не смогли рассчитать её доходность или стоимость.
+      missing_data: Данные отсутствуют
+    show:
+      avg_cost_label: Средняя стоимость
+      current_market_price_label: Текущая рыночная цена
+      delete: Удалить
+      delete_subtitle: Это удалит актив и все связанные сделки по этому счёту. Это действие нельзя отменить.
+      delete_title: Удалить актив
+      edit_security: Изменить ценную бумагу
+      history: История
+      no_trade_history: История сделок для этого актива отсутствует.
+      overview: Обзор
+      portfolio_weight_label: Доля в портфеле
+      settings: Настройки
+      security_label: Ценная бумага
+      originally: "была %{ticker}"
+      search_security: Найти ценную бумагу
+      search_security_placeholder: Поиск по тикеру или названию
+      cancel: Отмена
+      remap_security: Сохранить
+      provider_disabled_warning: "Обновление цен приостановлено — провайдер %{provider} отключён. Переключитесь на другого провайдера ниже или включите его в Настройках."
+      truncated_history_warning: "История цен доступна только начиная с %{date}. За более ранние даты данные от выбранного провайдера отсутствуют — это может происходить, если актив был размещён после даты вашей сделки или провайдер предоставляет ограниченное историческое окно на текущем тарифе."
+      switch_provider_label: Сменить провайдера
+      switch_provider_description: "%{provider} отключён. Найдите эту ценную бумагу у другого доступного провайдера."
+      switch_provider_button: Переключить
+      no_security_provider: Провайдер ценных бумаг не настроен. Невозможно выполнить поиск ценных бумаг.
+      security_remapped_label: Ценная бумага переназначена
+      provider_sent: "Провайдер отправил: %{ticker}"
+      reset_to_provider: Сбросить до значения провайдера
+      reset_confirm_title: Сбросить ценную бумагу до значения провайдера?
+      reset_confirm_body: "Это изменит ценную бумагу с %{current} обратно на %{original} и перенесёт все связанные сделки."
+      ticker_label: Тикер
+      trade_history_entry: "%{qty} акций %{security} по цене %{price}"
+      total_return_label: Общий доход
+      unknown: Неизвестно
+      cost_basis_locked_label: Базовая стоимость заблокирована
+      cost_basis_locked_description: Базовая стоимость, установленная вручную, не будет изменена при синхронизации.
+      unlock_cost_basis: Разблокировать
+      unlock_confirm_title: Разблокировать базовую стоимость?
+      unlock_confirm_body: Это позволит обновлять базовую стоимость при синхронизации с провайдером или расчёте по сделкам.
+      shares_label: Акции
+      book_value_label: Балансовая стоимость
+      market_value_label: Рыночная стоимость
+      market_data_label: Рыночные данные
+      market_data_sync_button: Обновить
+      last_price_update: Последнее обновление цены
+      syncing: Синхронизация...
+      never: Никогда

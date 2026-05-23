@@ -1,0 +1,12 @@
+---
+ru:
+  activerecord:
+    errors:
+      models:
+        sso_provider:
+          attributes:
+            settings:
+              saml_url_required: "Для SAML-провайдеров необходимо указать URL метаданных IdP или URL единого входа IdP"
+              saml_cert_required: "При отсутствии URL метаданных необходимо указать сертификат IdP или отпечаток сертификата"
+              metadata_url_invalid: "URL метаданных IdP должен быть допустимым URL"
+              sso_url_invalid: "URL единого входа IdP должен быть допустимым URL"

@@ -1,0 +1,18 @@
+---
+ru:
+  activerecord:
+    attributes:
+      import:
+        col_sep: Разделитель столбцов
+        col_seps:
+          comma: Запятая (,)
+          semicolon: Точка с запятой (;)
+        currency: Валюта
+        number_format: Формат чисел
+    errors:
+      models:
+        import:
+          duplicate_headers: "Заголовки CSV нормализуются в дублирующиеся столбцы: %{columns}"
+          attributes:
+            raw_file_str:
+              invalid_csv_format: не является допустимым форматом CSV

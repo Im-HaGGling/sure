@@ -1,0 +1,9 @@
+---
+ru:
+  activerecord:
+    errors:
+      models:
+        rule:
+          min_actions: "должно содержать хотя бы одно действие"
+          duplicate_actions: "Правило не может содержать повторяющиеся действия %{types}"
+          nested_conditions: "Составные условия не могут быть вложенными"

@@ -1,0 +1,47 @@
+---
+ru:
+  transfers:
+    create:
+      success: Перевод создан
+    destroy:
+      success: Перевод удалён
+    form:
+      amount: Сумма
+      calculate_rate_tab: Рассчитать курс FX
+      convert_tab: Конвертировать по курсу FX
+      date: Дата
+      destination_amount: Сумма получателя
+      destination_amount_display: "Сумма получателя: %{amount}"
+      exchange_rate: Обменный курс
+      exchange_rate_display: "Обменный курс: %{rate}"
+      exchange_rate_help: Выберите способ ввода суммы перевода.
+      expense: Расход
+      from: Откуда
+      income: Доход
+      select_account: Выберите счёт
+      source_amount: Сумма отправителя
+      submit: Создать перевод
+      to: Куда
+      transfer: Перевод
+    new:
+      title: Новый перевод
+    show:
+      delete: Удалить перевод
+      delete_subtitle: Это удалит перевод. Базовые транзакции удалены не будут.
+      delete_title: Удалить перевод?
+      details: Детали
+      mark_recurring: Отметить как регулярный
+      mark_recurring_subtitle: Отслеживать этот перевод как регулярный шаблон в ленте предстоящих и на странице регулярных операций.
+      mark_recurring_title: Отметить перевод как регулярный
+      note_label: Заметки
+      note_placeholder: Добавьте заметку к этому переводу
+      overview: Обзор
+      settings: Настройки
+      from: Откуда
+      to: Куда
+      date: Дата
+      amount: Сумма
+      category: Категория
+      uncategorized: Без категории
+    update:
+      success: Перевод обновлён

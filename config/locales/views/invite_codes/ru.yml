@@ -1,0 +1,10 @@
+---
+ru:
+  invite_codes:
+    create:
+      success: "Код сгенерирован"
+    destroy:
+      success: "Код удалён"
+    index:
+      invite_code_description: Сгенерируйте новый код, чтобы он отобразился здесь. Уже использованные коды больше не отображаются.
+      no_invite_codes: Нет кодов для отображения

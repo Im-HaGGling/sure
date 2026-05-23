@@ -1,0 +1,446 @@
+---
+ru:
+  import:
+    qif_category_selections:
+      update:
+        success: "Категории и теги сохранены."
+      show:
+        title: "Настроить и выбрать"
+        description: "Проверьте определённый формат даты, затем выберите категории и теги из вашего QIF-файла для импорта в %{product_name}."
+        categories_heading: Категории
+        categories_found:
+          one: "Найдена %{count} категория"
+          few: "Найдено %{count} категории"
+          many: "Найдено %{count} категорий"
+          other: "Найдено %{count} категорий"
+        category_name_col: Название категории
+        transactions_col: Транзакции
+        tags_heading: Теги
+        tags_found:
+          one: "Найден %{count} тег"
+          few: "Найдено %{count} тега"
+          many: "Найдено %{count} тегов"
+          other: "Найдено %{count} тегов"
+        tag_name_col: Название тега
+        txn_count:
+          one: "%{count} транзакция"
+          few: "%{count} транзакции"
+          many: "%{count} транзакций"
+          other: "%{count} транзакций"
+        split_warning_title: Обнаружены разделённые транзакции
+        split_warning_description: "Этот QIF-файл содержит разделённые транзакции. Разбивка пока не поддерживается, поэтому каждая разделённая транзакция будет импортирована как единая транзакция с полной суммой и без категории. Отдельные части разбивки не будут сохранены."
+        split_badge: разделённая
+        empty_state_primary: В этом QIF-файле не найдено категорий или тегов.
+        empty_state_secondary: Все транзакции будут импортированы без категорий и тегов.
+        submit: Перейти к проверке
+    cleans:
+      show:
+        not_configured: "Пожалуйста, настройте импорт перед продолжением."
+        description: "Отредактируйте данные в таблице ниже. Красные ячейки содержат ошибки."
+        errors_notice: "В ваших данных есть ошибки. Наведите курсор на ошибку, чтобы увидеть подробности."
+        errors_notice_mobile: "В ваших данных есть ошибки. Нажмите на подсказку с ошибкой, чтобы увидеть подробности."
+        title: Очистите данные
+        data_cleaned: Ваши данные очищены
+        next_step: Следующий шаг
+        all_rows: Все строки
+        error_rows: Строки с ошибками
+    configurations:
+      update:
+        success: Импорт успешно настроен.
+      account_import:
+        leave_empty: Оставить пустым
+        default: По умолчанию
+        entity_type: Тип объекта
+        name: Название
+        balance: Баланс
+        currency: Валюта
+        balance_date: Дата баланса
+        date_format: Формат даты
+        select_format: Выберите формат
+        apply_configuration: Применить конфигурацию
+      transaction_import:
+        date_label: Дата
+        select_column: Выберите столбец
+        select_format: Выберите формат
+        amount_label: Сумма
+        default: По умолчанию
+        currency_label: Валюта
+        format_label: Формат
+        amount_type_strategy_label: Стратегия типа суммы
+        select_strategy: Выберите стратегию
+        set: Установить
+        as_amount_type_column: как столбец типа суммы
+        select_value: Выберите значение
+        as_identifier_value: как значение идентификатора
+        treat_as_html: "Считать \"<span class=\"font-medium\">%{value}</span>\" как"
+        income_inflow: "Доход (приход)"
+        expense_outflow: "Расход (отток)"
+        select_type: Выберите тип
+        leave_empty: Оставить пустым
+        account_label: Счёт
+        name_label: Название
+        category_label: Категория
+        tags_label: Теги
+        notes_label: Примечания
+        apply_configuration: Применить конфигурацию
+        incomes_are_positive: Доходы положительные
+        incomes_are_negative: Доходы отрицательные
+        amount_type_label: Тип суммы
+        select_convention: Выберите соглашение
+        date_format_label: Формат даты
+        rows_to_skip_label: Пропустить первые n строк
+      trade_import:
+        select_column: Выберите столбец
+        date_label: Дата
+        quantity_label: Количество
+        buys_are_positive: Покупки имеют положительное количество
+        buys_are_negative: Покупки имеют отрицательное количество
+        default: По умолчанию
+        currency_label: Валюта
+        format_label: Формат
+        select_format: Выберите формат
+        ticker_label: Тикер
+        leave_empty: Оставить пустым
+        stock_exchange_code_label: Код биржи
+        price_label: Цена
+        account_label: Счёт
+        name_label: Название
+        note_label: Примечание
+        no_security_provider_warning: "Провайдер цен на ценные бумаги не настроен. Ваши сделки будут импортированы, но Sure не заполнит историю цен. Перейдите в настройки для настройки."
+        date_format_label: Формат даты
+        apply_configuration: Применить конфигурацию
+      category_import:
+        button_label: Продолжить
+        description: "Загрузите простой CSV-файл (например, тот, который мы создаём при экспорте данных). Мы автоматически сопоставим столбцы."
+        instructions: Нажмите «Продолжить», чтобы обработать CSV и перейти к шагу очистки.
+      mint_import:
+        date_format_label: Формат даты
+      actual_import:
+        preconfigured_notice: Мы предварительно настроили импорт из Actual Budget. Перейдите к следующему шагу.
+        leave_empty: Оставить пустым
+        date_label: Дата
+        date_format_label: Формат даты
+        amount_label: Сумма
+        signage_convention_label: Соглашение о знаке
+        incomes_are_negative: Доходы отрицательные
+        incomes_are_positive: Доходы положительные
+        account_label: "Счёт (необязательно)"
+        name_label: "Получатель (необязательно)"
+        category_label: "Категория (необязательно)"
+        notes_label: "Примечания (необязательно)"
+        apply_configuration: Применить конфигурацию
+      rule_import:
+        description: "Настройте импорт правил. Правила будут созданы или обновлены на основе данных CSV."
+        process_button: Обработать правила
+        process_help: Нажмите кнопку ниже, чтобы обработать CSV и сформировать строки правил.
+      show:
+        description: Выберите столбцы, соответствующие каждому полю в вашем CSV.
+        title: Настройте импорт
+    confirms:
+      sure_import:
+        title: Подтвердите импорт
+        description: Проверьте данные, которые будут импортированы из вашего файла экспорта.
+        summary: Сводка импорта
+        empty_summary: "Не удалось найти импортируемые записи в этом файле. Возможно, файл пустой, или строки не соответствуют ожидаемому формату экспорта (каждая строка должна быть объектом JSON с ключами «type» и «data», используя поддерживаемые типы)."
+        publish_button: Начать импорт
+        cancel: Отмена
+      mappings:
+        create_account: Создать счёт
+        csv_mapping_label: "%{mapping} в CSV"
+        sure_mapping_label: "%{mapping} в %{product_name}"
+        no_accounts: "У вас ещё нет счетов. Создайте счёт для использования с неназначенными строками CSV или вернитесь к шагу очистки и укажите название счёта."
+        rows_label: Строки
+        unassigned_account: Нужно создать новый счёт для неназначенных строк?
+        next: Далее
+      show:
+        invalid_data: "В ваших данных есть ошибки, отредактируйте их до устранения всех ошибок"
+        account_mapping_description: "Назначьте все счета из импортируемого файла существующим счетам. Вы также можете добавить новые счета или оставить их без категории."
+        account_mapping_title: Назначьте ваши счета
+        account_type_mapping_description: "Назначьте все типы счетов из импортируемого файла типам счетов"
+        account_type_mapping_title: Назначьте типы счетов
+        category_mapping_description: "Назначьте все категории из импортируемого файла существующим категориям. Вы также можете добавить новые категории или оставить их без категории."
+        category_mapping_title: Назначьте ваши категории
+        tag_mapping_description: "Назначьте все теги из импортируемого файла существующим тегам. Вы также можете добавить новые теги или оставить их без категории."
+        tag_mapping_title: Назначьте ваши теги
+    uploads:
+      update:
+        qif_uploaded: "QIF-файл успешно загружен."
+      show:
+        csv_invalid: "Должен быть корректный CSV с заголовками и хотя бы одной строкой данных"
+        drop_csv_title: Перетащите CSV для загрузки
+        drop_csv_subtitle: Ваш файл будет загружен автоматически
+        upload_csv_tab: Загрузить CSV
+        copy_paste_tab: Копировать и вставить
+        account_optional_label: "Счёт (необязательно)"
+        multi_account_import: Импорт нескольких счетов
+        upload_csv_button: Загрузить CSV
+        paste_csv_placeholder: Вставьте содержимое вашего CSV-файла здесь
+        download_sample_csv: Скачать образец CSV
+        to_see_format: чтобы увидеть требуемый формат CSV
+        qif_title: Загрузить QIF-файл
+        qif_description: Выберите счёт, которому принадлежит этот QIF-файл, затем загрузите ваш экспорт .qif из Quicken.
+        qif_account_label: Счёт
+        qif_account_placeholder: "Выберите счёт…"
+        qif_file_prompt: чтобы добавить ваш QIF-файл сюда
+        qif_file_hint: только .qif-файлы
+        qif_submit: Загрузить QIF
+        browse: Обзор
+        csv_file_prompt: чтобы добавить ваш CSV-файл сюда
+        description: "Вставьте или загрузите ваш CSV-файл ниже. Ознакомьтесь с инструкциями в таблице ниже перед началом."
+        instructions_1: Ниже приведён пример CSV со столбцами, доступными для импорта.
+        instructions_2: Ваш CSV должен иметь строку заголовка
+        instructions_3: "Вы можете называть столбцы как угодно. Вы сопоставите их на следующем шаге."
+        instructions_4: "Столбцы, отмеченные звёздочкой (*), содержат обязательные данные."
+        instructions_5: Без запятых, символов валюты и скобок в числах.
+        title: Импортируйте ваши данные
+      sure_import:
+        title: Импорт из экспорта
+        description: Загрузите файл all.ndjson из экспорта данных для восстановления счетов, транзакций, категорий и многого другого.
+        drop_title: Перетащите NDJSON для загрузки
+        drop_subtitle: Ваш файл будет загружен автоматически
+        browse: Обзор
+        browse_hint: чтобы добавить ваш файл all.ndjson сюда
+        upload_button: Загрузить NDJSON
+        hint_html: "Загрузите файл <strong>all.ndjson</strong> из ZIP-архива экспорта данных"
+        ndjson_invalid: Должен быть корректный NDJSON хотя бы с одной записью
+  imports:
+    mapping_labels:
+      account_type: "Тип счёта"
+      account: "Счёт"
+      category: "Категория"
+      tag: "Тег"
+    dry_run_resources:
+      transactions: "Транзакции"
+      balances: "Балансы"
+      accounts: "Счета"
+      categories: "Категории"
+      tags: "Теги"
+      rules: "Правила"
+      merchants: "Продавцы"
+      recurring_transactions: "Регулярные транзакции"
+      transfers: "Переводы"
+      rejected_transfers: "Отклонённые переводы"
+      trades: "Сделки"
+      holdings: "Активы"
+      valuations: "Оценки"
+      budgets: "Бюджеты"
+      budget_categories: "Категории бюджета"
+    column_labels:
+      date: "Дата"
+      amount: "Сумма"
+      name: "Название"
+      currency: "Валюта"
+      category: "Категория"
+      tags: "Теги"
+      account: "Счёт"
+      notes: "Примечания"
+      qty: "Количество"
+      ticker: "Тикер"
+      exchange: "Биржа"
+      price: "Цена"
+      entity_type: "Тип"
+      category_parent: "Родительская категория"
+      category_color: "Цвет"
+      category_icon: "Иконка Lucide"
+    update:
+      account_saved: "Счёт сохранён."
+      invalid_account: "Счёт не найден."
+    publish:
+      started: "Ваш импорт запущен в фоновом режиме."
+      max_rows_exceeded: "Ваш импорт превышает максимальное количество строк: %{max}."
+    revert:
+      started: "Откат импорта выполняется в фоновом режиме."
+    apply_template:
+      template_applied: "Шаблон применён."
+      no_template_found: "Шаблон не найден, пожалуйста, настройте импорт вручную."
+    destroy:
+      deleted: "Ваш импорт удалён."
+    failure:
+      title: Импорт не удался
+      description: Проверьте формат файла на наличие ошибок и убедитесь, что все обязательные поля заполнены, затем повторите попытку.
+      try_again: Попробовать снова
+    success:
+      title: Импорт выполнен успешно
+      description: Импортированные данные успешно добавлены в приложение и готовы к использованию.
+      back_to_dashboard: На панель управления
+      verification:
+        title: Проверка обратного считывания
+        checked: Проверено
+        mismatches: Несоответствия
+        status:
+          not_verified: Не проверено
+          matched: Совпадает
+          mismatch: Несоответствие
+          failed: Ошибка
+          reverted: Откатано
+    importing:
+      title: Импорт выполняется
+      description: "Ваш импорт выполняется. Проверьте меню импорта для обновления статуса или нажмите «Проверить статус», чтобы обновить страницу. Вы можете продолжать использовать приложение."
+      check_status: Проверить статус
+      back_to_dashboard: На панель управления
+    revert_failure:
+      title: Откат импорта не удался
+      description: Пожалуйста, попробуйте снова
+      try_again: Попробовать снова
+    date_format:
+      heading: Формат даты
+      description: "Формат даты был автоматически определён из вашего файла. Измените его, если даты отображаются некорректно."
+      preview: "Первая разобранная дата"
+      error_title: "Не удалось определить формат даты"
+      error_description: "Ни один из поддерживаемых форматов дат не смог разобрать даты в этом файле. Проверьте, что файл содержит корректные записи дат."
+    type_labels:
+      transaction_import: "Импорт транзакций"
+      trade_import: "Импорт сделок"
+      account_import: "Импорт счетов"
+      mint_import: "Импорт из Mint"
+      actual_import: "Импорт из Actual"
+      qif_import: "Импорт QIF"
+      category_import: "Импорт категорий"
+      rule_import: "Импорт правил"
+      pdf_import: "Импорт PDF"
+      document_import: "Импорт документа"
+      sure_import: "Импорт Sure"
+    steps:
+      upload: Загрузка
+      configure: Настройка
+      clean: Очистка
+      map: Сопоставление
+      confirm: Подтверждение
+      select: Выбор
+      progress: "Шаг %{step} из %{total}"
+    empty:
+      message: Импорты не найдены.
+    index:
+      title: Импорт
+      new: Новый импорт
+    table:
+      title: Импорт
+      header:
+        date: Дата
+        operation: Операция
+        status: Статус
+        actions: Действия
+      row:
+        type_labels:
+          transaction_import: "Транзакция"
+          trade_import: "Сделка"
+          account_import: "Счёт"
+          mint_import: "Mint"
+          actual_import: "Actual"
+          qif_import: "QIF"
+          category_import: "Категория"
+          rule_import: "Правило"
+          pdf_import: "PDF"
+          document_import: "Документ"
+          sure_import: "Sure"
+        status:
+          in_progress: Выполняется
+          uploading: Обработка строк
+          reverting: Откат
+          revert_failed: Откат не удался
+          complete: Завершено
+          failed: Ошибка
+        actions:
+          revert: Откатить
+          confirm_revert: "Это удалит транзакции, которые были импортированы, но вы сможете просмотреть и повторно импортировать данные в любое время."
+          delete: Удалить
+          view: Просмотр
+      empty: Импортов пока нет.
+    new:
+      description: Импортируйте из финансового инструмента или загрузите файлы с данными.
+      tab_financial_tools: Финансовые инструменты и файлы
+      tab_raw_data: Необработанные данные
+      coming_soon: Скоро
+      import_ynab: Импорт из YNAB
+      import_accounts: Импорт счетов
+      import_categories: Импорт категорий
+      import_mint: Импорт из Mint
+      import_actual: Импорт из Actual Budget
+      import_portfolio: Импорт инвестиций
+      import_rules: Импорт правил
+      import_transactions: Импорт транзакций
+      import_qif: Импорт из Quicken (QIF)
+      import_sure: Импорт из Sure
+      import_sure_description: "Полный экспорт в файле .ndjson"
+      import_file: Импорт документа
+      import_file_description: "ИИ-анализ PDF-файлов и загрузка документов с возможностью поиска"
+      requires_account: Сначала импортируйте счета, чтобы разблокировать эту опцию.
+      resume: "Продолжить %{type}"
+      sources: Источники
+      title: Новый импорт
+    create:
+      file_too_large: "Файл слишком большой. Максимальный размер — %{max_size} МБ."
+      invalid_file_type: Недопустимый тип файла. Пожалуйста, загрузите CSV-файл.
+      csv_uploaded: CSV успешно загружен.
+      ndjson_uploaded: NDJSON-файл успешно загружен.
+      pdf_too_large: "PDF-файл слишком большой. Максимальный размер — %{max_size} МБ."
+      pdf_processing: Ваш PDF обрабатывается. Вы получите письмо, когда анализ будет завершён.
+      invalid_pdf: Загруженный файл не является корректным PDF.
+      document_too_large: "Файл документа слишком большой. Максимальный размер — %{max_size} МБ."
+      invalid_document_file_type: Недопустимый тип файла документа для активного векторного хранилища.
+      document_uploaded: Документ успешно загружен.
+      document_upload_failed: Не удалось загрузить документ в векторное хранилище. Пожалуйста, попробуйте снова.
+      invalid_ndjson_file_type: "Недопустимый тип или формат файла. Пожалуйста, загрузите корректный файл экспорта .ndjson или .json."
+      document_provider_not_configured: Векторное хранилище для загрузки документов не настроено.
+    show:
+      finalize_upload: Пожалуйста, завершите загрузку файла.
+      finalize_mappings: Пожалуйста, завершите сопоставление перед продолжением.
+    ready:
+      description: "Вот сводка новых элементов, которые будут добавлены в ваш аккаунт после публикации импорта."
+      title: Подтвердите данные импорта
+      summary_item_label: Элемент
+      summary_count_label: Количество
+      empty_summary: "Не удалось найти импортируемые записи в этом файле. Возможно, файл пустой, или строки не соответствуют ожидаемому формату экспорта (каждая строка должна быть объектом JSON с ключами «type» и «data», используя поддерживаемые типы)."
+      publish_import: Опубликовать импорт
+      back_to_imports: К импортам
+    errors:
+      custom_column_requires_inflow: "Импорт пользовательских столбцов требует выбора столбца прихода"
+    document_types:
+      bank_statement: Банковская выписка
+      credit_card_statement: Выписка по кредитной карте
+      investment_statement: Инвестиционная выписка
+      financial_document: Финансовый документ
+      contract: Договор
+      other: Другой документ
+      unknown: Неизвестный документ
+    pdf_import:
+      processing_title: Обработка вашего PDF
+      processing_description: Мы анализируем ваш документ с помощью ИИ. Это может занять некоторое время. Вы получите письмо, когда анализ будет завершён.
+      check_status: Проверить статус
+      back_to_dashboard: На панель управления
+      failed_title: Обработка не удалась
+      failed_description: Нам не удалось обработать ваш PDF-документ. Пожалуйста, попробуйте снова или обратитесь в поддержку.
+      try_again: Попробовать снова
+      delete_import: Удалить импорт
+      complete_title: Документ проанализирован
+      complete_description: Мы проанализировали ваш PDF и вот что нашли.
+      document_type_label: Тип документа
+      summary_label: Сводка
+      email_sent_notice: Вам отправлено письмо со следующими шагами.
+      back_to_imports: К импортам
+      unknown_state_title: Неизвестное состояние
+      unknown_state_description: Этот импорт находится в неожиданном состоянии. Пожалуйста, вернитесь к импортам.
+      processing_failed_with_message: "%{message}"
+      processing_failed_generic: "Обработка не удалась: %{error}"
+      ready_for_review_title: Готово к проверке
+      ready_for_review_description: "Мы извлекли %{count} транзакций из вашей выписки. Проверьте и опубликуйте их, чтобы добавить в ваш счёт."
+      transactions_extracted: Транзакции извлечены
+      transactions_extracted_count:
+        one: "%{count} транзакция"
+        few: "%{count} транзакции"
+        many: "%{count} транзакций"
+        other: "%{count} транзакций"
+      select_account: Импортировать на счёт
+      select_account_placeholder: "Выберите счёт..."
+      select_account_hint: Выберите, на какой счёт импортировать эти транзакции.
+      no_accounts: "Счета не найдены. Пожалуйста, сначала создайте счёт."
+      create_account: Создать счёт
+      save_account: Сохранить
+      publish_transactions:
+        one: "Опубликовать %{count} транзакцию"
+        few: "Опубликовать %{count} транзакции"
+        many: "Опубликовать %{count} транзакций"
+        other: "Опубликовать %{count} транзакций"
+      review_transactions: Проверить транзакции
+      select_account_to_continue: Пожалуйста, выберите счёт выше для продолжения.
+      unknown_document_type: Неизвестно

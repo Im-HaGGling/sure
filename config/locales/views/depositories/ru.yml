@@ -1,0 +1,26 @@
+---
+ru:
+  depositories:
+    edit:
+      edit: "Редактировать %{account}"
+    form:
+      none: Нет
+      subtype_prompt: Выберите тип счёта
+    new:
+      title: Введите баланс счёта
+    subtypes:
+      cd:
+        long: Депозитный сертификат
+        short: CD
+      checking:
+        long: Расчётный счёт
+        short: Расчётный
+      hsa:
+        long: Медицинский сберегательный счёт
+        short: HSA
+      money_market:
+        long: Денежный рынок
+        short: MM
+      savings:
+        long: Сберегательный счёт
+        short: Сберегательный

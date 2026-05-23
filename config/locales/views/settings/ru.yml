@@ -1,0 +1,514 @@
+---
+ru:
+  views:
+    settings:
+      payments:
+        renewal: "Ваш вклад продолжается с %{date}."
+        cancellation: "Ваш вклад заканчивается %{date}."
+  settings:
+    debugs:
+      show:
+        page_title: "Отладка"
+        title: "Журнал событий отладки"
+        subtitle: "Значимые операционные события для суперадминистраторов. Сначала новые."
+        empty: "События отладки не найдены."
+        missing_value: "-"
+        filters:
+          all: "Все"
+          category: "Категория"
+          level: "Уровень"
+          source: "Источник"
+          provider: "Провайдер"
+          start_date: "С"
+          end_date: "По"
+          family_id: "ID семьи"
+          account_id: "ID счёта"
+          user_id: "ID пользователя"
+          account_provider_id: "ID провайдера счёта"
+          submit: "Применить"
+          reset: "Сбросить"
+        table:
+          time: "Время"
+          level: "Уровень"
+          category: "Категория"
+          source: "Источник"
+          message: "Сообщение"
+          context: "Контекст"
+          metadata: "Метаданные"
+          view_metadata: "Просмотр"
+        context:
+          provider: "provider=%{value}"
+          family: "family=%{value}"
+          account: "account=%{value}"
+          user: "user=%{value}"
+          account_provider: "account_provider=%{value}"
+    llm_usages:
+      show:
+        page_title: "Использование и затраты LLM"
+        subtitle: "Отслеживайте использование ИИ и расчётные расходы"
+        start_date: "Дата начала"
+        end_date: "Дата окончания"
+        filter: "Фильтр"
+        total_requests: "Всего запросов"
+        total_tokens: "Всего токенов"
+        prompt: "запрос"
+        completion: "ответ"
+        total_cost: "Общая стоимость"
+        avg_cost_per_request: "Средняя стоимость/запрос"
+        based_on_requests: "На основе %{with_cost} из %{total} запросов с данными о стоимости"
+        cost_by_operation: "Стоимость по операциям"
+        cost_by_model: "Стоимость по моделям"
+        recent_usage: "Последнее использование"
+        col_date: "Дата"
+        col_operation: "Операция"
+        col_model: "Модель"
+        col_tokens: "Токены"
+        col_cost: "Стоимость"
+        failed: "Ошибка"
+        no_usage_data: "Данные об использовании за выбранный период не найдены"
+        cost_estimates_title: "О расчёте стоимости"
+        cost_estimates_description: "Стоимость рассчитывается на основе тарифов OpenAI по состоянию на 2025 год. Фактические расходы могут отличаться. Тарификация производится за 1 миллион токенов и зависит от модели. Для пользовательских или самостоятельно размещённых моделей будет отображаться «N/A», и они не включаются в общую стоимость."
+    ai_prompts:
+      show:
+        page_title: AI-подсказки
+        openai_label: OpenAI
+        disable_ai: Отключить ИИ-ассистента
+        prompt_instructions: Инструкции к подсказкам
+        main_system_prompt:
+          title: Основной системный промпт
+          subtitle: Основные инструкции, определяющие поведение ИИ-ассистента во всех чат-разговорах
+        transaction_categorizer:
+          title: Категоризатор транзакций
+          subtitle: ИИ автоматически категоризирует ваши транзакции на основе заданных категорий
+        merchant_detector:
+          title: Определитель продавца
+          subtitle: ИИ идентифицирует и обогащает данные транзакций информацией о продавце
+    payments:
+      show:
+        page_title: Платежи
+        subscription_subtitle: Обновите данные вашей кредитной карты
+        subscription_title: Управление взносами
+        currently_on_plan: "Текущий план:"
+        trialing: "Используется открытое демо %{product_name}"
+        trial_days_left:
+          one: "Данные будут удалены через %{count} день"
+          few: "Данные будут удалены через %{count} дня"
+          many: "Данные будут удалены через %{count} дней"
+          other: "Данные будут удалены через %{count} дней"
+        not_contributing_prefix: "Вы в настоящее время"
+        not_contributing_emphasis: "не делаете взносы"
+        contributions_note: "Взносы в %{product_name} будут отображаться здесь."
+        manage: "Управление"
+        choose_level: "Выбрать уровень"
+        payment_via_stripe: "Оплата через Stripe"
+    appearances:
+      show:
+        page_title: Внешний вид
+        theme_title: Тема
+        theme_subtitle: Выберите предпочтительную тему для приложения
+        theme_dark: Тёмная
+        theme_light: Светлая
+        theme_system: Системная
+        transactions_title: Транзакции
+        transactions_subtitle: Настройте отображение транзакций
+        dashboard_title: Панель управления
+        dashboard_subtitle: Настройте отображение панели управления
+        dashboard_two_column_title: Двухколоночный макет
+        dashboard_two_column_description: Отображать виджеты панели управления в два столбца на больших экранах. При отключении виджеты располагаются в один столбец.
+        split_grouped_title: Группировать разделённые транзакции
+        split_grouped_description: Показывать разделённые транзакции сгруппированными под родительской в списке. При отключении подтранзакции отображаются как отдельные строки.
+    preferences:
+      show:
+        country: Страна
+        currency: Валюта
+        date_format: Формат даты
+        general_subtitle: Настройте свои предпочтения
+        general_title: Основные
+        default_period: Период по умолчанию
+        default_account_order: Порядок счетов по умолчанию
+        language: Язык
+        language_auto: Язык браузера
+        page_title: Предпочтения
+        timezone: Часовой пояс
+        month_start_day: Начало месяца бюджета
+        month_start_day_hint: Укажите, когда начинается месяц бюджета (например, день выплаты зарплаты)
+        month_start_day_warning: Ваши бюджеты и расчёты с начала месяца будут использовать этот пользовательский день начала вместо 1-го числа каждого месяца.
+        translations_notice: Обратите внимание, что мы всё ещё работаем над переводами для различных языков.
+        currencies_title: "Валюты %{moniker}"
+        currencies_subtitle: "Выберите, какие валюты отображаются в денежных полях для вашего %{moniker}"
+        base_currency_label: Базовая валюта
+        base_currency_badge: Базовая валюта
+        additional_currencies_label: Дополнительные валюты
+        no_additional_currencies: Не выбрано
+        currencies_more: "+%{count} ещё"
+        manage_currencies: Управление валютами
+        manage_currencies_subtitle: Снимите выбор с валют, которые вы не используете, или сократите список до нескольких.
+        select_all_currencies: Выбрать все
+        select_base_only: Только базовая валюта
+        currency_search_placeholder: Поиск валют
+        no_matching_currencies: Валюты не найдены
+        selected_currencies_count:
+          one: "Выбрано %{count}"
+          few: "Выбрано %{count}"
+          many: "Выбрано %{count}"
+          other: "Выбрано %{count}"
+        save_currencies: Сохранить валюты
+        sharing_title: "Общий доступ %{moniker}"
+        sharing_subtitle: "Управляйте общим доступом к счетам в вашем %{moniker}"
+        sharing_default_label: Общий доступ по умолчанию для новых счетов
+        sharing_shared: Открыть всем участникам
+        sharing_private: По умолчанию приватный
+        preview:
+          title: Включить предварительные функции
+          description: Подключитесь к функциям в разработке с метками «preview» или «canary».
+    profiles:
+      destroy:
+        cannot_remove_self: Вы не можете удалить себя из аккаунта.
+        member_removal_failed: При удалении участника возникла проблема.
+        member_removed: Участник успешно удалён.
+        not_authorized: У вас нет прав для удаления участников.
+      show:
+        confirm_delete:
+          body: "Вы уверены, что хотите навсегда удалить свой аккаунт? Это действие необратимо."
+          title: "Удалить аккаунт?"
+        confirm_reset:
+          body: Вы уверены, что хотите сбросить аккаунт? Это удалит все ваши счета, категории, продавцов, теги и другие данные. Это действие нельзя отменить.
+          title: "Сбросить аккаунт?"
+        confirm_reset_with_sample_data:
+          body: Вы уверены, что хотите сбросить аккаунт и загрузить демонстрационные данные? Это удалит ваши текущие данные и заменит их тестовыми, чтобы вы могли безопасно изучить Sure.
+          title: "Сбросить аккаунт и загрузить демонстрационные данные?"
+        confirm_remove_invitation:
+          body: "Вы уверены, что хотите удалить приглашение для %{email}?"
+          title: Удалить приглашение
+        confirm_remove_member:
+          body: "Вы уверены, что хотите удалить %{name} из своего аккаунта?"
+          title: Удалить участника
+        danger_zone_title: Опасная зона
+        delete_account: Удалить аккаунт
+        delete_account_warning: "Удаление аккаунта навсегда уничтожит все ваши данные и не может быть отменено."
+        reset_account: Сбросить аккаунт
+        reset_account_warning: Сброс аккаунта удалит все ваши счета, категории, продавцов, теги и другие данные, но сохранит ваш аккаунт пользователя.
+        reset_account_with_sample_data: Сбросить и загрузить демо
+        reset_account_with_sample_data_warning: Удалить все ваши текущие данные и загрузить свежие демонстрационные данные для изучения в предзаполненной среде.
+        email: Электронная почта
+        first_name: Имя
+        group_form_input_placeholder: Введите название группы
+        group_form_label: Название группы
+        group_title: Участники группы
+        household_form_input_placeholder: Введите название домохозяйства
+        household_form_label: Название домохозяйства
+        household_subtitle: "Приглашённые могут войти в ваш аккаунт %{moniker} и получить доступ к общим ресурсам."
+        household_title: Домохозяйство
+        invitation_link: Ссылка-приглашение
+        invite_member: Добавить участника
+        last_name: Фамилия
+        page_title: Информация профиля
+        pending: Ожидает
+        profile_subtitle: "Настройте своё отображение в %{product_name}"
+        profile_title: Личные данные
+        remove_invitation: Удалить приглашение
+        remove_member: Удалить участника
+        save: Сохранить
+    securities:
+      show:
+        page_title: Безопасность
+        mfa_title: Двухфакторная аутентификация
+        mfa_description: Добавьте дополнительный уровень защиты, требуя при входе код из приложения-аутентификатора
+        enable_mfa: Включить 2FA
+        disable_mfa: Отключить 2FA
+        disable_mfa_confirm: Вы уверены, что хотите отключить двухфакторную аутентификацию?
+        sso_title: Подключённые аккаунты
+        sso_subtitle: Управляйте подключениями через единый вход (SSO)
+        sso_disconnect: Отключить
+        sso_last_used: Последнее использование
+        sso_never: Никогда
+        sso_no_email: Нет электронной почты
+        sso_no_identities: Аккаунты SSO не подключены
+        sso_connect_hint: Выйдите и войдите через провайдера SSO, чтобы подключить аккаунт.
+        sso_confirm_title: "Отключить аккаунт?"
+        sso_confirm_body: "Вы уверены, что хотите отключить аккаунт %{provider}? Вы можете переподключить его позже, войдя через этого провайдера снова."
+        sso_confirm_button: Отключить
+        sso_warning_message: Это ваш единственный способ входа. Перед отключением установите пароль в настройках безопасности, иначе вы можете потерять доступ к аккаунту.
+    settings_nav:
+      accounts_label: Счета
+      advanced_section_title: Дополнительно
+      ai_prompts_label: AI-подсказки
+      api_key_label: API-ключ
+      payment_label: Платёж
+      categories_label: Категории
+      feedback_label: Обратная связь
+      general_section_title: Основные
+      imports_label: Импорт
+      exports_label: Экспорт
+      llm_usage_label: Использование LLM
+      logout: Выйти
+      merchants_label: Продавцы
+      providers_label: Провайдеры
+      guides_label: Руководства
+      other_section_title: Ещё
+      preferences_label: Предпочтения
+      profile_label: Информация профиля
+      recurring_transactions_label: Регулярные
+      rules_label: Правила
+      security_label: Безопасность
+      self_hosting_label: Самостоятельный хостинг
+      sso_providers_label: Провайдеры SSO
+      statement_vault_label: Хранилище выписок
+      tags_label: Теги
+      transactions_section_title: Транзакции
+      users_label: Пользователи
+      whats_new_label: Что нового
+      api_keys_label: API-ключ
+      appearance_label: Внешний вид
+      bank_sync_label: Синхронизация банка
+      debug_label: Отладка
+    settings_nav_link_large:
+      next: Далее
+      previous: Назад
+    user_avatar_field:
+      accepted_formats: JPG или PNG. Максимум 5 МБ.
+      choose: Загрузить фото
+      choose_label: "(необязательно)"
+      change: Изменить фото
+    providers:
+      update:
+        updated_successfully: Настройки провайдера успешно обновлены
+        no_changes: Изменения не были внесены
+      not_authorized: Нет доступа
+      bank_sync:
+        page_title: Синхронизация банка
+        lede: Подключите внешние счета, чтобы транзакции, балансы и активы автоматически поступали в Sure.
+      status:
+        ok: Подключено
+        warn: Требуется действие
+        err: Ошибка
+        off: Не настроено
+      maturity:
+        beta: Бета
+        alpha: Альфа
+      drawer_trust_statement: "Доступ только для чтения. Sure никогда не переводит деньги, а ваши учётные данные хранятся в зашифрованном виде."
+      setup_steps:
+        eyebrow: Настройка
+        need_help: "Нужна помощь?"
+      connect: Подключить
+      groups:
+        your_connections: Ваши подключения
+        available: Доступные
+        empty_available: Все доступные провайдеры подключены.
+      health_strip:
+        connected: подключено
+        needs_attention: требует внимания
+        accounts_syncing: счета синхронизируются
+        last_synced: "Последняя синхронизация %{time} назад"
+      meta:
+        sync_error: Ошибка синхронизации
+        no_recent_sync: Синхронизация просрочена
+        registration_needed: Требуется регистрация
+        reconsent_required: Требуется повторное согласие
+        reconsent_needed:
+          one: "Повторное согласие через %{count} день"
+          few: "Повторное согласие через %{count} дня"
+          many: "Повторное согласие через %{count} дней"
+          other: "Повторное согласие через %{count} дней"
+        last_synced: "Синхронизировано %{time} назад"
+      sync_all: Синхронизировать все
+      sync_all_in_progress: "Синхронизация всех подключённых провайдеров…"
+      sync_all_recently: Синхронизация уже выполняется. Попробуйте через мгновение.
+      sync_provider: Синхронизировать сейчас
+      sync_provider_in_progress: Синхронизация запущена.
+      recently_synced: Только что синхронизировано. Попробуйте через мгновение.
+      taglines:
+        simplefin: Подключите банковские счета США через открытый протокол SimpleFIN.
+        lunchflow: "Подключите 20 000+ банков из 40+ стран (Великобритания, ЕС, США и другие!)"
+        enable_banking: Синхронизируйте европейские банковские счета через открытый банкинг PSD2.
+        coinstats: Отслеживайте весь криптопортфель через кошельки и биржи.
+        mercury: Автоматически синхронизируйте бизнес-счета Mercury.
+        brex: Синхронизируйте наличные и корпоративные карты Brex с доступом только для чтения.
+        coinbase: Импортируйте криптоактивы Coinbase и отслеживайте доходность.
+        binance: Синхронизируйте спотовые балансы Binance с помощью API-ключа только для чтения.
+        kraken: Синхронизируйте балансы Kraken и исполненные спотовые сделки с помощью API-ключа только для чтения.
+        snaptrade: Подключите брокерские счета через агрегационную сеть SnapTrade.
+        ibkr: Синхронизируйте инвестиционные счета Interactive Brokers через импорт Flex Query.
+        indexa_capital: Отслеживайте автоматизированный инвестиционный портфель Indexa Capital.
+        sophtron: Подключите банки и коммунальные службы США и Канады.
+        plaid: Подключите тысячи финансовых учреждений США через Plaid.
+        plaid_eu: Подключите европейские финансовые учреждения через Plaid (PSD2 / Open Banking).
+      search_filters:
+        aria_label: Поиск провайдеров
+        placeholder: Поиск провайдеров
+        chips:
+          all: Все
+          bank: Банки
+          crypto: Криптовалюта
+          investment: Инвестиции
+      empty_filter: Провайдеры, соответствующие фильтру, не найдены.
+      clear_filter: Сбросить фильтры
+      encryption_error:
+        title: Ключи шифрования отсутствуют
+        message: "Для синхронизации банка требуется настройка шифрования Active Record. Укажите primary_key, deterministic_key и key_derivation_salt в учётных данных Rails или переменных среды."
+      provider_form:
+        save_and_connect: "Сохранить и подключить"
+      coinbase_panel:
+        setup_instructions: "Для подключения Coinbase:"
+        step1_html: "Перейдите в <a href=\"https://portal.cdp.coinbase.com/projects/api-keys\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline\">настройки API Coinbase</a>"
+        step2: Создайте новый API-ключ с правами только для чтения (просмотр счетов, просмотр транзакций)
+        step3: Скопируйте API-ключ и секрет API и вставьте их ниже
+        api_key_label: API-ключ
+        api_key_placeholder: Введите ваш API-ключ Coinbase
+        api_secret_label: Секрет API
+        api_secret_placeholder: Введите ваш секрет API Coinbase
+        connect_button: Подключить Coinbase
+        syncing: "Синхронизация..."
+        sync: Синхронизировать
+        disconnect_confirm: Вы уверены, что хотите отключить это подключение Coinbase? Синхронизированные счета станут ручными.
+      binance_panel:
+        setup_instructions: "Для подключения Binance создайте API-ключ только для чтения:"
+        step1_html: 'Перейдите в <a href="https://www.binance.com/en/my/settings/api-management" target="_blank" rel="noopener noreferrer" class="underline">управление API Binance</a>'
+        step2: "Создайте новый API-ключ только с разрешением на чтение"
+        step3: "Вставьте API-ключ и секрет ниже"
+        no_withdraw_title: "Только ключ для чтения"
+        no_withdraw_body: "Не включайте разрешение на вывод средств при создании API-ключа Binance. Sure нужен только доступ для чтения."
+        ip_hint_title: "Требуется белый список IP"
+        ip_hint_body: "Добавьте исходящий IP сервера приложения в белый список API-ключа Binance:"
+        ip_hint_contact_admin: "Обратитесь к администратору для получения исходящего IP-адреса сервера приложения."
+        api_key_label: API-ключ
+        api_key_placeholder: Вставьте ваш API-ключ Binance
+        api_secret_label: Секрет API
+        api_secret_placeholder: Вставьте ваш секрет API Binance
+        connect_button: Подключить Binance
+        syncing: "Синхронизация..."
+        sync: Синхронизировать
+        disconnect_confirm: "Вы уверены, что хотите отключить Binance?"
+      kraken_panel:
+        step1_html: 'Перейдите в <a href="https://pro.kraken.com/app/settings/api" target="_blank" rel="noopener noreferrer" class="underline">настройки API Kraken</a>'
+        step2: "Создайте API-ключ только с правами «Query Funds» и «Query Closed Orders & Trades»."
+        step3: "Вставьте API-ключ и приватный ключ ниже."
+        read_only_title: "Только синхронизация биржи для чтения"
+        read_only_body: "Не предоставляйте разрешения на торговлю, отмену, вывод, экспорт, журнал, Earn, стейкинг или переводы. Sure импортирует только балансы, активы и исполненные спотовые сделки."
+        default_connection_name: Kraken
+        add_connection: Добавить подключение Kraken
+        update_connection: Обновить подключение
+        connection_name_label: Название подключения
+        connection_name_placeholder: Основной Kraken
+        api_key_label: API-ключ
+        api_key_placeholder: Вставьте ваш API-ключ Kraken
+        keep_api_key_placeholder: Оставьте пустым, чтобы сохранить текущий API-ключ
+        api_secret_label: Приватный ключ
+        api_secret_placeholder: Вставьте ваш приватный ключ Kraken
+        keep_api_secret_placeholder: Оставьте пустым, чтобы сохранить текущий приватный ключ
+        setup_accounts: Настроить счёт
+        syncing: "Синхронизация..."
+        sync: Синхронизировать
+        disconnect: Отключить
+        disconnect_confirm: "Вы уверены, что хотите отключить %{name}?"
+      enable_banking_panel:
+        callback_url_instruction: "Для URL обратного вызова используйте %{callback_url}."
+        connection_error: Ошибка подключения
+        step_1_html: "Перейдите на %{link} и получите учётные данные разработчика."
+        step_2: "Выберите страну и вставьте идентификатор приложения и клиентский сертификат ниже."
+        step_3: "Сохраните, затем используйте «Добавить подключение» для связи с банком."
+        config_locked_title: "Конфигурация заблокирована"
+        config_locked_message: "Отключите все связанные банки перед изменением этих учётных данных."
+        application_id_label: "Идентификатор приложения"
+        application_id_placeholder_new: "Введите идентификатор приложения"
+        application_id_placeholder_update: "Введите новый идентификатор для обновления"
+        client_certificate_label: "Клиентский сертификат (с приватным ключом)"
+        save_and_connect: "Сохранить и подключить"
+        update_connection: "Обновить подключение"
+        connected_bank: "Подключённый банк"
+        session_expires: "Сессия истекает: %{date}"
+        unknown: "Неизвестно"
+        connection: "Подключение"
+        session_expired_reconnect: "Сессия истекла — переподключитесь"
+        configured: "Настроено"
+        ready_to_link: "Готово к связке счетов"
+        sync: "Синхронизировать"
+        reconnect: "Переподключить"
+        connect_bank: "Подключить банк"
+        remove: "Удалить"
+        remove_confirm: "Вы уверены, что хотите удалить это подключение?"
+        add_connection: "Добавить подключение"
+        syncing: "Синхронизация"
+        select_country: "Выберите страну..."
+        country_label: "Страна"
+      lunchflow_panel:
+        step_1_html: "Перейдите на %{link} и создайте API-ключ."
+        step_2: "Вставьте ключ ниже и подключитесь."
+        step_3: "Затем перейдите в раздел Счета для привязки синхронизированных счетов."
+        api_key_label: "API-ключ"
+        api_key_placeholder_new: "Вставьте API-ключ сюда"
+        api_key_placeholder_update: "Введите новый API-ключ для обновления"
+        base_url_label: "Базовый URL (необязательно)"
+        base_url_placeholder: "https://lunchflow.app/api/v1 (по умолчанию)"
+        save_and_connect: "Сохранить и подключить"
+        update_connection: "Обновить подключение"
+      simplefin_panel:
+        step_1_html: "Перейдите на %{link} для получения одноразового токена настройки."
+        step_2: "Вставьте токен ниже и подключитесь."
+        step_3: "Затем перейдите в раздел Счета для привязки синхронизированных счетов."
+        setup_token_label: "Токен настройки"
+        setup_token_placeholder: "Вставьте токен настройки SimpleFIN"
+        save_and_connect: "Сохранить и подключить"
+      plaid_panel:
+        step_1_html: "Откройте %{link} и скопируйте Client ID и секретный ключ."
+        step_2: "Выберите среду. Используйте sandbox для тестирования и production для реальных счетов."
+        step_3: "Вставьте учётные данные ниже и подключитесь."
+      plaid_eu_panel:
+        step_1_html: "Откройте %{link} и скопируйте EU Client ID и секретный ключ."
+      not_found: Провайдер не найден.
+      sync_provider_no_items: Нет доступных подключений для синхронизации.
+      ibkr_panel:
+        steps:
+          step_1: 'В клиентском портале IBKR перейдите в раздел «Производительность и отчёты» > «Flex-запросы».'
+          step_2: 'Нажмите значок «+» в разделе «Activity Flex Query», чтобы создать новый запрос.'
+          step_3: 'Назовите запрос (например, «Sure Sync»), затем ознакомьтесь с деталями Flex-запроса ниже и включите перечисленные разделы, поля и параметры конфигурации.'
+          step_4: 'Сохраните запрос, запишите «Query ID», затем с помощью значка шестерёнки в разделе «Flex Web Service Configuration» сгенерируйте токен доступа.'
+          step_5: "Вставьте Query ID и токен ниже, сохраните конфигурацию, затем перейдите в раздел Счета для привязки обнаруженных счетов IBKR."
+        flex_query_details:
+          eyebrow: Flex-запрос
+          title: Разделы, поля и конфигурация
+          summary: Разверните, чтобы увидеть точные разделы, поля и настройки, которые должен включать ваш Activity Flex Query IBKR.
+          sections_heading: Включите эти разделы и поля
+          configuration_heading: Установите эти параметры запроса
+        sections:
+          account_information: "Информация о счёте: Account ID, Currency"
+          cash_report: "Денежный отчёт:"
+          cash_report_options: "Параметры: None"
+          cash_report_fields: "Поля: Currency, Ending Cash"
+          cash_transactions: "Денежные транзакции:"
+          cash_transactions_options: "Параметры: Dividends, Deposits & Withdrawals, Detail"
+          cash_transactions_fields: "Поля: Amount, Conid, Currency, FX Rate To Base, Report Date, Transaction ID, Type"
+          change_in_position_value_summary: "Сводка изменения стоимости позиции: Currency, End Of Period Value"
+          net_asset_value: "Чистая стоимость активов (NAV) в базовой валюте:"
+          net_asset_value_options: "Параметры: None"
+          net_asset_value_fields: "Поля: Currency, Report Date, Total"
+          open_positions: "Открытые позиции:"
+          open_positions_options: "Параметры: Summary"
+          open_positions_fields: "Поля: Asset Class, Conid, Cost Basis Price, Currency, FX Rate To Base, Mark Price, Quantity, Report Date, Security ID, Security ID Type, Side, Symbol"
+          trades: "Сделки:"
+          trades_options: "Параметры: Execution"
+          trades_fields: "Поля: Asset Class, Buy/Sell, Conid, Currency, FX Rate To Base, IB Commission, IB Commission Currency, Quantity, Symbol, Trade Date, Trade ID, TradePrice, Transaction ID"
+        configuration:
+          models: "Модели: Optional"
+          format: "Формат: XML"
+          period: "Период: Last 365 Calendar Days"
+          date_format: "Формат даты: yyyy-MM-dd"
+          time_format: "Формат времени: HH:mm:ss"
+          date_time_separator: "Разделитель даты/времени: ; (точка с запятой)"
+          profit_and_loss: "Прибыли и убытки: Default"
+          all_other_options: 'Все остальные параметры конфигурации: "No"'
+        report_window_note: "Flex-отчёты IBKR ограничены окном запроса, настроенным в IBKR. Sure импортирует полные текущие активы и данные об активности за последние 365 дней из этого отчёта."
+        sync: Синхронизировать
+        disconnect_confirm: Отключить Interactive Brokers?
+        query_id_label: Query ID
+        query_id_placeholder_new: Введите ваш IBKR Flex Query ID
+        query_id_placeholder_existing: Оставьте пустым, чтобы сохранить текущий Query ID
+        token_label: Токен
+        token_placeholder_new: Введите ваш токен IBKR Flex Web Service
+        token_placeholder_existing: Оставьте пустым, чтобы сохранить текущий токен
+        save_configuration: Сохранить конфигурацию
+        update_configuration: Обновить конфигурацию
+        status_configured_prefix: "%{summary}. Перейдите на вкладку"
+        accounts_tab: Счета
+        status_configured_suffix: для управления обнаруженными счетами.
+        not_configured: Не настроено.

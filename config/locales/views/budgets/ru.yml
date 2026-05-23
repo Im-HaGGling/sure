@@ -1,0 +1,97 @@
+---
+ru:
+  budgets:
+    budget_donut:
+      spent: "Потрачено"
+      new_budget: "Новый бюджет"
+      of_budget: "из %{amount}"
+      unused: "Остаток"
+    budget_header:
+      today: "Сегодня"
+    budget_nav:
+      categories: Категории
+      setup: Настройка
+    over_allocation_warning:
+      over_allocated_message: "Вы превысили выделенный бюджет. Пожалуйста, исправьте распределение."
+      fix_allocations: "Исправить распределение"
+    actuals_summary:
+      income: "Доход"
+      expenses: "Расходы"
+    budgeted_summary:
+      expected_income: "Ожидаемый доход"
+      budgeted: "По бюджету"
+      earned: "%{amount} заработано"
+      over: "%{amount} превышено"
+      left: "%{amount} осталось"
+      spent: "%{amount} потрачено"
+    edit:
+      setup_title: "Настройте ваш бюджет"
+      setup_description: "Введите ваш ежемесячный доход и запланированные расходы для настройки бюджета."
+      budgeted_spending: "Запланированные расходы"
+      expected_income: "Ожидаемый доход"
+      autosuggest_title: "Автоподбор доходов и расходов"
+      autosuggest_description: "Расчёт будет основан на истории транзакций. AI может ошибаться — проверьте перед продолжением."
+      continue: "Продолжить"
+    name:
+      custom_range: "%{start} - %{end_date}"
+      month_year: "%{month}"
+    show:
+      categories:
+        amount: Сумма
+        edit: Редактировать
+        title: Категории
+      on_track_categories:
+        short_title: В норме
+        title: В норме
+      over_budget_categories:
+        short_title: Перерасход
+        title: Перерасход
+      filter:
+        all: Все
+        on_track: В норме
+        over_budget: Перерасход
+      tabs:
+        actual: Фактически
+        budgeted: По бюджету
+    copy_previous_prompt:
+      title: "Настройте ваш бюджет"
+      description: "Вы можете скопировать бюджет из %{source_name} или начать с нуля."
+      copy_button: "Скопировать из %{source_name}"
+      fresh_button: "Начать с нуля"
+    copy_previous:
+      success: "Бюджет скопирован из %{source_name}"
+      no_source: "Предыдущий бюджет для копирования не найден"
+      already_initialized: "Этот бюджет уже настроен"
+  budget_categories:
+    allocation_progress:
+      budget_exceeded_html: 'Бюджет превышен на <span class="text-red-500 privacy-sensitive">%{amount}</span>'
+      left_to_allocate: осталось распределить
+      over_set: "> 100% задано"
+      percent_set: "%{percent} задано"
+    budget_category_form:
+      monthly_average: "%{amount}/м ср."
+      shared_placeholder: Общий
+      shared_title: Оставьте пустым, чтобы использовать бюджет родительской категории
+    confirm_button:
+      confirm: "Подтвердить"
+    no_categories:
+      oops: "Упс!"
+      no_categories_message: "Вы ещё не создали и не назначили категории расходов для ваших транзакций."
+      use_defaults: "Использовать стандартные (рекомендуется)"
+      new_category: "Новая категория"
+    index:
+      title: "Редактировать бюджеты категорий"
+      description: "Настройте бюджеты категорий для установки лимитов расходов. Нераспределённые средства будут автоматически отнесены к «без категории»."
+    show:
+      category: "Категория"
+      overview: "Обзор"
+      spending: "Расходы за %{date}"
+      status: "Статус"
+      overspent: "перерасход"
+      left: "осталось"
+      budgeted: "По бюджету"
+      monthly_average_spending: "Средние ежемесячные расходы"
+      monthly_median_spending: "Медианные ежемесячные расходы"
+      recent_transactions: "Последние транзакции"
+      view_all_transactions: "Посмотреть все транзакции категории"
+      no_transactions: "Транзакции за данный период бюджета не найдены."

@@ -1,0 +1,77 @@
+---
+ru:
+  coinstats_items:
+    create:
+      success: Подключение к провайдеру CoinStats успешно настроено.
+      default_name: Подключение CoinStats
+      errors:
+        validation_failed: "Ошибка валидации: %{message}."
+    update:
+      success: Подключение к провайдеру CoinStats успешно обновлено.
+      errors:
+        validation_failed: "Ошибка валидации: %{message}."
+    destroy:
+      success: Подключение к провайдеру CoinStats запланировано для удаления.
+    link_wallet:
+      success: "%{count} криптокошелёк(ов) успешно привязан."
+      missing_params: "Отсутствуют обязательные параметры: адрес и блокчейн."
+      failed: Привязка криптокошелька не удалась.
+      error: "Привязка криптокошелька не удалась: %{message}."
+    link_exchange:
+      success: "Биржа %{name} привязана."
+      missing_params: Биржа и учётные данные обязательны.
+      invalid_exchange: Выбранная биржа больше не поддерживается.
+      failed: Не удалось привязать биржу.
+      error: "Не удалось привязать биржу: %{message}."
+    new:
+      title: Привязать криптовалюту через CoinStats
+      blockchain_fetch_error: Не удалось загрузить блокчейны. Пожалуйста, попробуйте позже.
+      link_wallet_title: Привязать адрес кошелька
+      link_wallet_description: Отслеживайте кошелёк с самостоятельным хранением или отдельный on-chain адрес через CoinStats.
+      address_label: Адрес
+      address_placeholder: Обязательно
+      blockchain_label: Блокчейн
+      blockchain_placeholder: Обязательно
+      blockchain_select_blank: Выберите блокчейн
+      link_wallet_submit: Привязать криптокошелёк
+      link_exchange_title: Привязать API биржи
+      link_exchange_description: Используйте API-ключ биржи с правами только на чтение, чтобы CoinStats мог синхронизировать балансы и транзакции с Bitvavo, Binance и других поддерживаемых бирж.
+      link_exchange_note: Если ваша биржа требует активации API-ключа или подтверждения по электронной почте, выполните этот шаг перед привязкой здесь.
+      exchange_select_blank: Выберите биржу
+      exchange_label: Биржа
+      link_exchange_submit: Привязать биржу
+      not_configured_title: Подключение к провайдеру CoinStats не настроено
+      not_configured_message: Для привязки криптокошелька или биржи необходимо сначала настроить подключение к провайдеру CoinStats.
+      not_configured_step1_html: Перейдите в <strong>Настройки → Провайдеры</strong>
+      not_configured_step2_html: Найдите провайдера <strong>CoinStats</strong>
+      not_configured_step3_html: Следуйте предоставленным <strong>инструкциям по настройке</strong> для завершения конфигурации провайдера
+      go_to_settings: Перейти к настройкам провайдера
+      setup_instructions: "Инструкции по настройке:"
+      step1_html: Посетите <a href="https://openapi.coinstats.app/" class="link" target="_blank" rel="noopener noreferrer">панель управления CoinStats Public API</a> для получения API-ключа.
+      step2: Введите ваш API-ключ ниже и нажмите «Настроить».
+      step3_html: После успешного подключения перейдите на вкладку <a href="%{accounts_url}" class="link" data-turbo-frame="_top">Счета</a> для настройки криптосчетов.
+      api_key_label: API Key
+      api_key_placeholder: Обязательно
+      configure: Настроить
+      update_configuration: Перенастроить
+      default_name: Подключение CoinStats
+    coinstats_item:
+      deletion_in_progress: Данные криптокошелька удаляются…
+      provider_name: CoinStats
+      syncing: Синхронизация…
+      sync_status:
+        no_accounts: Криптокошельки не найдены
+        all_synced:
+          one: "%{count} криптокошелёк синхронизирован"
+          few: "%{count} криптокошелька синхронизировано"
+          many: "%{count} криптокошельков синхронизировано"
+          other: "%{count} криптокошельков синхронизировано"
+        partial_sync: "%{linked_count} криптокошельков синхронизировано, %{unlinked_count} требуют настройки"
+      reconnect: Переподключить
+      status: Последняя синхронизация %{timestamp} назад
+      status_never: Никогда не синхронизировалось
+      status_with_summary: "Последняя синхронизация %{timestamp} назад • %{summary}"
+      update_api_key: Обновить API Key
+      delete: Удалить
+      no_wallets_title: Нет подключённых криптокошельков
+      no_wallets_message: К CoinStats пока не подключено ни одного криптокошелька.

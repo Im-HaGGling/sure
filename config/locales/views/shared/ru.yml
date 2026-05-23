@@ -1,0 +1,38 @@
+---
+ru:
+  concerns:
+    self_hostable:
+      redis_configured: "Redis теперь настроен правильно! Теперь вы можете настроить ваше приложение Sure."
+  shared:
+    confirm_modal:
+      accept: Подтвердить
+      body_html: "<p>Вы не сможете отменить это действие</p>"
+      cancel: Отмена
+      title: Вы уверены?
+    money_field:
+      label: Сумма
+    exchange_rate_tabs:
+      calculate_rate_tab: Рассчитать курс обмена
+      convert_tab: Конвертировать по курсу обмена
+      destination_amount: Сумма получения
+      exchange_rate: Курс обмена
+      exchange_rate_help: Выберите способ ввода суммы.
+    syncing_notice:
+      syncing: Синхронизация данных счетов...
+    require_admin: "Это действие доступно только администраторам"
+    custom_confirm:
+      default_title: "Вы уверены?"
+      default_body: "Это действие необратимо."
+      default_btn_text: "Подтвердить"
+    family_moniker:
+      group_plural: Группы
+      group_singular: Группа
+      plural: Семьи
+      singular: Семья
+    trend_change:
+      no_change: "без изменений"
+    cancel: Отмена
+    transaction_tabs:
+      expense: Расход
+      income: Доход
+      transfer: Перевод

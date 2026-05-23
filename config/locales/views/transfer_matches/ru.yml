@@ -1,0 +1,24 @@
+---
+ru:
+  transfer_matches:
+    create:
+      success: Перевод создан
+    new:
+      header:
+        title: Сопоставить перевод или платёж
+        subtitle: Сопоставьте соответствующую транзакцию в другом счёте или создайте новую, если она не существует.
+      from_account: Со счёта
+      from_account_named: "Со счёта: %{name}"
+      to_account: На счёт
+      to_account_named: "На счёт: %{name}"
+      outflow_transaction: Исходящая транзакция
+      inflow_transaction: Входящая транзакция
+      create_transfer_match: Создать соответствие перевода
+    matching_fields:
+      select_method: Выберите метод сопоставления транзакций.
+      match_existing_recommended: Сопоставить с существующей транзакцией (рекомендуется)
+      create_new_transaction: Создать новую транзакцию
+      matching_method: Метод сопоставления
+      matching_transaction: Сопоставляемая транзакция
+      target_account: Целевой счёт
+      no_matching_transactions: Не удалось найти транзакции для сопоставления в других счетах. Выберите счёт, и мы создадим для вас новую входящую транзакцию.

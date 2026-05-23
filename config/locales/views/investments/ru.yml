@@ -1,0 +1,189 @@
+---
+ru:
+  investments:
+    edit:
+      edit: Редактировать %{account}
+    form:
+      none: Нет
+      subtype_prompt: Выберите тип инвестиций
+    new:
+      title: Введите баланс счёта
+    show:
+      chart_title: Общая стоимость
+    subtypes:
+      brokerage:
+        short: Брокерский
+        long: Брокерский счёт
+      401k:
+        short: 401(k)
+        long: 401(k)
+      roth_401k:
+        short: Roth 401(k)
+        long: Roth 401(k)
+      403b:
+        short: 403(b)
+        long: 403(b)
+      457b:
+        short: 457(b)
+        long: 457(b)
+      tsp:
+        short: TSP
+        long: Thrift Savings Plan
+      ira:
+        short: IRA
+        long: Традиционный IRA
+      roth_ira:
+        short: Roth IRA
+        long: Roth IRA
+      sep_ira:
+        short: SEP IRA
+        long: SEP IRA
+      simple_ira:
+        short: SIMPLE IRA
+        long: SIMPLE IRA
+      529_plan:
+        short: 529 Plan
+        long: 529 Plan (образовательные сбережения)
+      hsa:
+        short: HSA
+        long: Медицинский сберегательный счёт
+      ugma:
+        short: UGMA
+        long: Опекунский счёт UGMA
+      utma:
+        short: UTMA
+        long: Опекунский счёт UTMA
+      isa:
+        short: ISA
+        long: Индивидуальный сберегательный счёт
+      lisa:
+        short: LISA
+        long: Пожизненный ISA
+      sipp:
+        short: SIPP
+        long: Самостоятельно управляемая личная пенсия
+      workplace_pension_uk:
+        short: Пенсия
+        long: Корпоративная пенсия
+      rrsp:
+        short: RRSP
+        long: Зарегистрированный пенсионный накопительный план
+      tfsa:
+        short: TFSA
+        long: Безналоговый сберегательный счёт
+      resp:
+        short: RESP
+        long: Зарегистрированный образовательный накопительный план
+      lira:
+        short: LIRA
+        long: Заблокированный пенсионный счёт
+      rrif:
+        short: RRIF
+        long: Зарегистрированный пенсионный доходный фонд
+      super:
+        short: Super
+        long: Суперанация
+      smsf:
+        short: SMSF
+        long: Самостоятельно управляемый суперфонд
+      pea:
+        short: PEA
+        long: Plan d'Épargne en Actions
+      pillar_3a:
+        short: Pillar 3a
+        long: Частная пенсия (3-й уровень a)
+      riester:
+        short: Riester
+        long: Riester-Rente
+      nps:
+        short: NPS
+        long: Национальная пенсионная система
+      apy:
+        short: APY
+        long: Atal Pension Yojana
+      indian_stocks:
+        short: Indian Stocks
+        long: Индийские акции (Demat)
+      indian_equity:
+        short: Indian Equity
+        long: Indian Equity
+      indian_etf:
+        short: Indian ETF
+        long: Indian ETF
+      life_insurance:
+        short: Страхование жизни
+        long: Страхование жизни
+      ppf:
+        short: PPF
+        long: Публичный провидентный фонд
+      ssy:
+        short: SSY
+        long: Sukanya Samriddhi Yojana
+      nsc:
+        short: NSC
+        long: Национальный сберегательный сертификат
+      scss:
+        short: SCSS
+        long: Сберегательная схема для пожилых граждан
+      fd:
+        short: FD
+        long: Срочный депозит
+      rd:
+        short: RD
+        long: Накопительный депозит
+      pomis:
+        short: POMIS
+        long: Ежемесячная доходная схема почтового отделения
+      kvp:
+        short: KVP
+        long: Kisan Vikas Patra
+      gold_etf:
+        short: Gold ETF
+        long: Gold ETF
+      gold_mf:
+        short: Gold MF
+        long: Золотой паевой фонд
+      sgb:
+        short: SGB
+        long: Суверенная золотая облигация
+      g_sec:
+        short: G-Sec
+        long: Государственные ценные бумаги (G-Secs)
+      sdl:
+        short: SDL
+        long: Кредиты на развитие штатов (SDLs)
+      corporate_bond:
+        short: Corporate Bond
+        long: Корпоративная облигация
+      infrastructure_bond:
+        short: Infra Bond
+        long: Инфраструктурная облигация
+      tax_free_bond:
+        short: Tax-Free Bond
+        long: Безналоговая облигация
+      pension:
+        short: Пенсия
+        long: Пенсионный фонд
+      retirement:
+        short: Пенсионный
+        long: Пенсионный накопительный счёт
+      mutual_fund:
+        short: Паевой фонд
+        long: Паевой инвестиционный фонд
+      gold:
+        short: Золото
+        long: Золото (физическое или цифровое)
+      angel:
+        short: Ангел
+        long: Ангельские инвестиции
+      trust:
+        short: Траст
+        long: Траст
+      other:
+        short: Другое
+        long: Другие инвестиции
+    value_tooltip:
+      cash: Денежные средства
+      holdings: Активы
+      total: Баланс портфеля
+      total_value_tooltip: Общий баланс портфеля — это сумма брокерских денежных средств (доступных для торговли) и текущей рыночной стоимости ваших активов.

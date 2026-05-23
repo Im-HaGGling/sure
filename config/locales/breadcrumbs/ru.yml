@@ -1,0 +1,87 @@
+---
+ru:
+  breadcrumbs:
+    account_sharings: Общий доступ к счетам
+    account_statements: Хранилище выписок
+    accounts: Счета
+    ai_prompts: AI-запросы
+    api_key: API Key
+    api_keys: API Keys
+    appearance: Внешний вид
+    appearances: Внешний вид
+    bank_sync: Синхронизация с банком
+    binance_items: Binance
+    brex_items: Brex
+    budget_categories: Категории бюджета
+    budgets: Бюджеты
+    categories: Категории
+    categorize: Категоризация
+    chats: Чаты
+    coinbase_items: Coinbase
+    coinstats_items: CoinStats
+    credit_cards: Кредитные карты
+    cryptos: Криптовалюта
+    dashboard: Панель управления
+    debug: Отладка
+    debugs: Отладка
+    depositories: Кассовые счета
+    enable_banking_items: Enable Banking
+    exports: Экспорт
+    family_exports: Экспорт
+    family_merchants: Продавцы
+    guides: Руководства
+    holdings: Активы
+    home: Главная
+    hostings: Самостоятельный хостинг
+    ibkr_items: Interactive Brokers
+    impersonation_sessions: Имперсонации
+    imports: Импорт
+    indexa_capital_items: Indexa Capital
+    intro: Введение
+    investments: Инвестиции
+    invitations: Приглашения
+    invite_codes: Коды приглашений
+    kraken_items: Kraken
+    llm_usage: Использование LLM
+    llm_usages: Использование LLM
+    loans: Кредиты
+    lunchflow_items: Lunch Flow
+    merchants: Продавцы
+    mercury_items: Mercury
+    messages: Сообщения
+    mfa: Двухфакторная аутентификация
+    oidc_accounts: SSO-аккаунты
+    onboardings: Онбординг
+    other_assets: Прочие активы
+    other_liabilities: Прочие обязательства
+    payments: Платежи
+    pending_duplicate_merges: Проверка дублей
+    plaid_items: Plaid
+    preferences: Настройки
+    profile: Данные профиля
+    profiles: Данные профиля
+    properties: Недвижимость
+    providers: Провайдеры
+    recurring_transactions: Регулярные
+    registrations: Регистрация
+    reports: Отчёты
+    rules: Правила
+    securities: Ценная бумага
+    security: Безопасность
+    self_hosting: Самостоятельный хостинг
+    sessions: Вход
+    simplefin_items: SimpleFIN
+    snaptrade_items: SnapTrade
+    sophtron_items: Sophtron
+    splits: Разделение
+    sso_identities: SSO-подключения
+    sso_providers: SSO-провайдеры
+    subscriptions: Подписка
+    tags: Теги
+    trades: Сделки
+    transactions: Транзакции
+    transfer_matches: Совпадения переводов
+    transfers: Переводы
+    users: Пользователи
+    valuations: Оценки
+    vehicles: Транспорт

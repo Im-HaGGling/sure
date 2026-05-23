@@ -1,0 +1,250 @@
+---
+ru:
+  reports:
+    index:
+      title: Отчёты
+      subtitle: Полная аналитика вашего финансового состояния
+      export: Экспорт CSV
+      print_report: Распечатать отчёт
+      drag_to_reorder: "Перетащите для изменения порядка секций"
+      toggle_section: "Переключить видимость секции"
+      periods:
+        monthly: По месяцам
+        quarterly: По кварталам
+        ytd: С начала года
+        last_6_months: Последние 6 месяцев
+        custom: Произвольный период
+      date_range:
+        from: С
+        to: По
+      showing_period: "Данные за период с %{start} по %{end}"
+      previous_period: "Предыдущий период"
+      next_period: "Следующий период"
+      today: "Сегодня"
+      period_label:
+        quarterly: "К%{quarter} %{year}"
+        ytd: "С начала года %{year}"
+        past_year: "%{year}"
+        last_6_months: "%{start} – %{end}"
+      period_picker:
+        quarter: "К%{quarter} %{year}"
+        ytd: "С начала года %{year}"
+      previous_year: "Предыдущий год"
+      next_year: "Следующий год"
+      previous_decade: "Предыдущее десятилетие"
+      next_decade: "Следующее десятилетие"
+    invalid_date_range: "Дата окончания не может быть раньше даты начала. Даты были переставлены."
+    summary:
+      total_income: Общий доход
+      total_expenses: Общие расходы
+      net_savings: Чистые сбережения
+      budget_performance: Исполнение бюджета
+      vs_previous: по сравнению с предыдущим периодом
+      income_minus_expenses: Доход минус расходы
+      of_budget_used: бюджета использовано
+      no_budget_data: Нет данных о бюджете за этот период
+    budget_performance:
+      title: Исполнение бюджета
+      spent: Потрачено
+      budgeted: Запланировано
+      remaining: Остаток
+      over_by: Превышение на
+      shared: общий
+      suggested_daily: "%{amount} рекомендуется в день на оставшиеся %{days} дней"
+      no_budgets: Бюджетные категории на этот месяц не настроены
+      status:
+        good: В норме
+        warning: Близко к лимиту
+        over: Бюджет превышен
+    trends:
+      title: Тренды и аналитика
+      monthly_breakdown: Разбивка по месяцам
+      month: Месяц
+      income: Доход
+      expenses: Расходы
+      net: Итого
+      savings_rate: Норма сбережений
+      current: текущий
+      avg_monthly_income: Ср. ежемесячный доход
+      avg_monthly_expenses: Ср. ежемесячные расходы
+      avg_monthly_savings: Ср. ежемесячные сбережения
+      no_data: Данные о трендах недоступны
+      spending_patterns: Паттерны расходов
+      weekday_spending: Расходы в будни
+      weekend_spending: Расходы в выходные
+      total: Итого
+      avg_per_transaction: Ср. на транзакцию
+      transactions: Транзакции
+      insight_title: Наблюдение
+      insight_higher_weekend: "В выходные вы тратите на %{percent}% больше за транзакцию, чем в будни"
+      insight_higher_weekday: "В будни вы тратите на %{percent}% больше за транзакцию, чем в выходные"
+      insight_similar: "Ваши расходы на транзакцию в будни и выходные примерно одинаковы"
+      no_spending_data: Нет данных о расходах за выбранный период
+    empty_state:
+      title: Данные недоступны
+      description: Начните отслеживать финансы, добавив транзакции или подключив счета, чтобы увидеть полные отчёты
+      add_transaction: Добавить транзакцию
+      add_account: Добавить счёт
+    transactions_breakdown:
+      title: Разбивка активности
+      no_transactions: За выбранный период и фильтры активность не найдена
+      filters:
+        title: Фильтры
+        category: Категория
+        account: Счёт
+        tag: Тег
+        amount_min: Мин. сумма
+        amount_max: Макс. сумма
+        date_range: Диапазон дат
+        all_categories: Все категории
+        all_accounts: Все счета
+        all_tags: Все теги
+        apply: Применить фильтры
+        clear: Сбросить фильтры
+      sort:
+        label: Сортировать по
+        date_desc: Дате (новейшие)
+        amount_desc: Сумме (убывание)
+        amount_asc: Сумме (возрастание)
+      export:
+        label: Экспорт
+        csv: CSV
+        excel: Excel
+        pdf: PDF
+        google_sheets: Открыть в Google Sheets
+      table:
+        category: Категория
+        amount: Сумма
+        type: Тип
+        expense: Расходы
+        income: Доход
+        uncategorized: Без категории
+        entries:
+          one: "%{count} запись"
+          few: "%{count} записи"
+          many: "%{count} записей"
+          other: "%{count} записей"
+        percentage: "% от итога"
+      pagination:
+        showing:
+          one: "Показана %{count} запись"
+          few: "Показаны %{count} записи"
+          many: "Показано %{count} записей"
+          other: "Показано %{count} записей"
+        previous: Назад
+        next: Вперёд
+    net_worth:
+      title: Чистый капитал
+      current_net_worth: Текущий чистый капитал
+      period_change: Изменение за период
+      assets_vs_liabilities: Активы и обязательства
+      total_assets: Активы
+      total_liabilities: Обязательства
+      no_assets: Нет активов
+      no_liabilities: Нет обязательств
+    investment_performance:
+      title: Результаты инвестиций
+      portfolio_value: Стоимость портфеля
+      total_return: Общая доходность
+      contributions: Взносы за период
+      withdrawals: Снятия за период
+      top_holdings: Топ активов
+      holding: Актив
+      weight: Доля
+      value: Стоимость
+      return: Доходность
+      accounts: Инвестиционные счета
+      gains_by_tax_treatment: Прибыль по налоговому режиму
+      unrealized_gains: Нереализованная прибыль
+      realized_gains: Реализованная прибыль
+      total_gains: Общая прибыль
+      taxable_realized_note: Эта прибыль может облагаться налогом
+      no_data: "-"
+      view_details: Подробнее
+      holdings_count:
+        one: "%{count} актив"
+        few: "%{count} актива"
+        many: "%{count} активов"
+        other: "%{count} активов"
+      sells_count:
+        one: "%{count} продажа"
+        few: "%{count} продажи"
+        many: "%{count} продаж"
+        other: "%{count} продаж"
+      holdings: Активы
+      sell_trades: Сделки продажи
+      and_more: "+%{count} ещё"
+    investment_flows:
+      title: Инвестиционные потоки
+      description: Отслеживайте движение денег в ваши инвестиционные счета и из них через взносы и снятия.
+      contributions: Взносы
+      contributions_description: Деньги, добавленные в инвестиции
+      withdrawals: Снятия
+      withdrawals_description: Деньги, снятые из инвестиций
+      net_flow: Чистый поток
+      net_flow_description: Общее чистое изменение
+    google_sheets_instructions:
+      title_with_key: "✅ Скопируйте URL для Google Sheets"
+      title_no_key: "⚠️ Требуется API-ключ"
+      ready: Ваш URL CSV (с API-ключом) готов.
+      steps: "Для импорта в Google Sheets:\n1. Создайте новую таблицу Google\n2. В ячейке A1 введите формулу, указанную ниже\n3. Нажмите Enter"
+      security_warning: "Этот URL содержит ваш API-ключ. Храните его в безопасности!"
+      need_key: Для импорта данных в Google Sheets необходим API-ключ.
+      step1: "Перейдите в Настройки → API-ключи"
+      step2: "Создайте новый API-ключ с правом «чтение»"
+      step3: Скопируйте API-ключ
+      step4: "Добавьте его к этому URL как: ?api_key=YOUR_KEY"
+      example: Пример
+      then_use: Затем используйте полный URL с =IMPORTDATA() в Google Sheets.
+      open_sheets: Открыть Google Sheets
+      go_to_api_keys: Перейти к API-ключам
+      close: Понятно
+    print:
+      document_title: Финансовый отчёт
+      title: Финансовый отчёт
+      generated_on: "Сформировано %{date}"
+      summary:
+        title: Сводка
+        income: Доход
+        expenses: Расходы
+        net_savings: Чистые сбережения
+        budget: Бюджет
+        vs_prior: "%{percent}% по сравнению с предыдущим"
+        of_income: "%{percent}% от дохода"
+        used: использовано
+      net_worth:
+        title: Чистый капитал
+        current_balance: Текущий баланс
+        this_period: за этот период
+        assets: Активы
+        liabilities: Обязательства
+        no_liabilities: Нет обязательств
+      trends:
+        title: Ежемесячные тренды
+        month: Месяц
+        income: Доход
+        expenses: Расходы
+        net: Итого
+        savings_rate: Норма сбережений
+        average: Среднее
+        current_month_note: "* Текущий месяц (неполные данные)"
+      investments:
+        title: Инвестиции
+        portfolio_value: Стоимость портфеля
+        total_return: Общая доходность
+        contributions: Взносы
+        withdrawals: Снятия
+        this_period: за этот период
+        top_holdings: Топ активов
+        holding: Актив
+        weight: Доля
+        value: Стоимость
+        return: Доходность
+      spending:
+        title: Расходы по категориям
+        income: Доход
+        expenses: Расходы
+        category: Категория
+        amount: Сумма
+        percent: "%"
+        more_categories: "+ %{count} категорий ещё"

@@ -1,0 +1,7 @@
+---
+ru:
+  activerecord:
+    errors:
+      models:
+        api_key:
+          cannot_destroy_demo_key: "Нельзя удалить демонстрационный API-ключ мониторинга"

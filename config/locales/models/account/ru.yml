@@ -1,0 +1,34 @@
+---
+ru:
+  account_order:
+    balance_asc:
+      label: Баланс (по возрастанию)
+      label_short: Баланс ↑
+    balance_desc:
+      label: Баланс (по убыванию)
+      label_short: Баланс ↓
+    name_asc:
+      label: Название (А-Я)
+      label_short: Название ↑
+    name_desc:
+      label: Название (Я-А)
+      label_short: Название ↓
+  activerecord:
+    attributes:
+      account:
+        balance: Баланс
+        currency: Валюта
+        family: "%{moniker}"
+        family_id: "%{moniker}"
+        name: Название
+        subtype: Подтип
+    models:
+      account: Счёт
+      account/credit: Кредитная карта
+      account/depository: Банковский счёт
+      account/investment: Инвестиции
+      account/loan: Кредит
+      account/other_asset: Прочие активы
+      account/other_liability: Прочие обязательства
+      account/property: Недвижимость
+      account/vehicle: Транспорт

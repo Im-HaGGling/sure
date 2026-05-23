@@ -1,0 +1,7 @@
+---
+ru:
+  activerecord:
+    errors:
+      models:
+        simplefin_account:
+          no_balance: "Аккаунт SimpleFin должен иметь текущий или доступный баланс"

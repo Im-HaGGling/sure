@@ -1,0 +1,93 @@
+---
+ru:
+  kraken_items:
+    provider_connection:
+      default_name: Kraken
+      default_description: Подключить биржевой счёт Kraken
+      name: "Kraken - %{name}"
+      description: "Подключить к %{name}"
+    create:
+      default_name: Kraken
+      success: Успешно подключено к Kraken. Ваш биржевой счёт синхронизируется.
+    update:
+      success: Подключение к Kraken успешно обновлено.
+    destroy:
+      success: Подключение к Kraken запланировано для удаления.
+    select_accounts:
+      select_connection: Выберите подключение к Kraken в настройках провайдера.
+      no_credentials_configured: Добавьте API-ключи Kraken перед настройкой счетов.
+    link_accounts:
+      select_connection: Выберите подключение к Kraken перед привязкой счетов.
+    select_existing_account:
+      title: Привязать счёт Kraken
+      no_accounts_found: Счета Kraken не найдены.
+      wait_for_sync: Дождитесь завершения синхронизации Kraken.
+      check_provider_health: Проверьте правильность ваших API-ключей Kraken.
+      link: Привязать
+      cancel: Отмена
+    link_existing_account:
+      success: Счёт успешно привязан к Kraken
+      select_connection: Выберите подключение к Kraken перед привязкой счетов.
+      errors:
+        only_manual: К Kraken можно привязывать только ручные биржевые счета криптовалюты без существующей ссылки на провайдера
+        invalid_kraken_account: Недействительный счёт Kraken
+        kraken_account_already_linked: Этот счёт Kraken уже привязан
+    setup_accounts:
+      title: Импортировать счёт Kraken
+      subtitle: Выберите биржевой счёт для отслеживания
+      instructions: Kraken импортирует один объединённый биржевой счёт криптовалюты для этого подключения, только с активами и исполненными спот-сделками.
+      no_accounts: Все счета Kraken уже импортированы.
+      accounts_count:
+        one: "%{count} счёт доступен"
+        few: "%{count} счёта доступно"
+        many: "%{count} счетов доступно"
+        other: "%{count} счетов доступно"
+      select_all: Выбрать все
+      import_selected: Импортировать выбранные
+      cancel: Отмена
+      creating: Импортирование...
+    complete_account_setup:
+      success:
+        one: "Импортирован %{count} счёт"
+        few: "Импортировано %{count} счёта"
+        many: "Импортировано %{count} счетов"
+        other: "Импортировано %{count} счетов"
+      none_selected: Счета не выбраны
+      no_accounts: Нет счетов для импорта
+    kraken_item:
+      provider_name: Kraken
+      syncing: Синхронизация...
+      reconnect: Требуется обновление учётных данных
+      deletion_in_progress: Удаление...
+      sync_status:
+        no_accounts: Счета не найдены
+        all_synced:
+          one: "%{count} счёт синхронизирован"
+          few: "%{count} счёта синхронизировано"
+          many: "%{count} счетов синхронизировано"
+          other: "%{count} счетов синхронизировано"
+        partial_sync: "%{linked_count} синхронизировано, %{unlinked_count} требуют настройки"
+      status: "Последняя синхронизация %{timestamp} назад"
+      status_with_summary: "Последняя синхронизация %{timestamp} назад - %{summary}"
+      status_never: Никогда не синхронизировалось
+      delete: Удалить
+      no_accounts_title: Счета не найдены
+      no_accounts_message: Ваш биржевой счёт Kraken появится здесь после синхронизации.
+      setup_needed: Счёт готов к импорту
+      setup_description: Импортировать это подключение Kraken как биржевой счёт криптовалюты.
+      setup_action: Импортировать счёт
+      import_accounts_menu: Импортировать счёт
+      stale_rate_warning: "Баланс является приблизительным, так как точный обменный курс за %{date} был недоступен. Будет обновлено при следующей синхронизации."
+  kraken_item:
+    syncer:
+      checking_credentials: Проверка учётных данных...
+      credentials_invalid: Недействительные API-ключи Kraken. Пожалуйста, проверьте ваш API-ключ и секрет.
+      importing_accounts: Импорт счетов из Kraken...
+      checking_configuration: Проверка конфигурации счёта...
+      accounts_need_setup:
+        one: "%{count} счёт требует настройки"
+        few: "%{count} счёта требуют настройки"
+        many: "%{count} счетов требуют настройки"
+        other: "%{count} счетов требуют настройки"
+      processing_accounts: Обработка данных счёта...
+      calculating_balances: Расчёт балансов...

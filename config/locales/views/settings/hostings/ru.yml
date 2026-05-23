@@ -1,0 +1,194 @@
+---
+ru:
+  settings:
+    hostings:
+      invite_code_settings:
+        description: Управляйте регистрацией новых пользователей в вашем экземпляре %{product}.
+        email_confirmation_description: Если включено, пользователи должны подтверждать адрес электронной почты при его изменении.
+        email_confirmation_title: Требовать подтверждение email
+        default_family_title: Семья по умолчанию для новых пользователей
+        default_family_description: "Добавлять новых пользователей в эту семью/группу только если у них нет приглашения."
+        default_family_none: Нет (создать новую семью)
+        generate_tokens: Сгенерировать новый код
+        generated_tokens: Сгенерированные коды
+        title: Регистрация
+        states:
+          open: Открыта
+          closed: Закрыта
+          invite_only: Только по приглашению
+      show:
+        general: Общие настройки
+        ai_assistant: ИИ-ассистент
+        financial_data_providers: Провайдеры финансовых данных
+        sync_settings: Настройки синхронизации
+        invites: Коды приглашений
+        title: Самостоятельный хостинг
+        danger_zone: Опасная зона
+        clear_cache: Очистить кэш данных
+        clear_cache_warning: Очистка кэша данных удалит все обменные курсы, цены ценных бумаг, балансы счётов и другие данные. Счета, транзакции, категории и другие пользовательские данные затронуты не будут.
+        confirm_clear_cache:
+          title: Очистить кэш данных?
+          body: Вы уверены, что хотите очистить кэш данных? Это удалит все обменные курсы, цены ценных бумаг, балансы счётов и другие данные. Это действие нельзя отменить.
+      provider_selection:
+        exchange_rate_title: Провайдер обменных курсов
+        exchange_rate_description: Выберите одного провайдера для получения обменных курсов валют.
+        exchange_rate_provider_label: Провайдер обменных курсов
+        securities_title: Провайдеры ценных бумаг
+        securities_description: Включите одного или нескольких провайдеров для получения котировок акций, ETF и паевых фондов. При поиске запрашиваются все включённые провайдеры, результаты объединяются.
+        env_configured_message: Выбор провайдера отключён, так как установлены переменные среды. Чтобы включить выбор здесь, удалите эти переменные из конфигурации.
+        twelve_data_hint: требуется API-ключ, 800 кредитов/день
+        yahoo_finance_hint: бесплатно, API-ключ не нужен
+        requires_api_key: требуется API-ключ
+        requires_api_key_eodhd: требуется API-ключ, лимит 20 запросов/день
+        requires_api_key_alpha_vantage: требуется API-ключ, лимит 25 запросов/день
+        mfapi_hint: бесплатно, без API-ключа — только индийские паевые фонды
+        binance_public_hint: бесплатно, без API-ключа — только криптовалюта (BTC, ETH и др.)
+        providers:
+          twelve_data: Twelve Data
+          yahoo_finance: Yahoo Finance
+          tiingo: Tiingo
+          eodhd: EODHD
+          alpha_vantage: Alpha Vantage
+          mfapi: MFAPI.in
+          binance_public: Binance
+      assistant_settings:
+        title: ИИ-ассистент
+        description: Выберите режим работы чат-ассистента. Встроенный режим использует настроенного LLM-провайдера напрямую. Внешний режим делегирует запросы удалённому ИИ-агенту, который может обращаться к финансовым инструментам Sure через MCP.
+        type_label: Тип ассистента
+        type_builtin: Встроенный (прямой LLM)
+        type_external: Внешний (удалённый агент)
+        external_status: Конечная точка внешнего ассистента
+        external_configured: Настроено
+        external_not_configured: Не настроено. Введите URL и токен ниже или задайте переменные среды EXTERNAL_ASSISTANT_URL и EXTERNAL_ASSISTANT_TOKEN.
+        env_notice: "Тип ассистента заблокирован на '%{type}' через переменную среды ASSISTANT_TYPE."
+        env_configured_external: Успешно настроено через переменные среды.
+        url_label: URL конечной точки
+        url_placeholder: "https://your-agent-host/v1/chat"
+        url_help: Полный URL конечной точки API вашего агента. Его предоставит ваш провайдер агента.
+        token_label: Токен API
+        token_placeholder: Введите токен от вашего провайдера агента
+        token_help: Токен аутентификации от вашего внешнего агента. Отправляется как Bearer-токен с каждым запросом.
+        agent_id_label: ID агента (необязательно)
+        agent_id_placeholder: "main (по умолчанию)"
+        agent_id_help: Направляет запрос к конкретному агенту, если провайдер размещает несколько. Оставьте пустым для использования агента по умолчанию.
+        disconnect_title: Внешнее подключение
+        disconnect_description: Удалить подключение внешнего ассистента и вернуться к встроенному.
+        disconnect_button: Отключить
+        confirm_disconnect:
+          title: Отключить внешний ассистент?
+          body: Сохранённые URL, токен и ID агента будут удалены, и произойдёт переключение на встроенный ассистент. Позже вы сможете подключиться повторно, введя новые учётные данные.
+      brand_fetch_settings:
+        description: Введите Client ID, предоставленный Brand Fetch
+        env_configured_message: Вы успешно настроили Client ID Brand Fetch через переменную среды BRAND_FETCH_CLIENT_ID.
+        show_details: "(показать детали)"
+        setup_step_1_html: 'Посетите <a href="https://brandfetch.com/developers" target="_blank" rel="noopener noreferrer" class="underline">brandfetch.com</a> и создайте бесплатный аккаунт разработчика Brand Fetch.'
+        setup_step_2_html: 'Перейдите на страницу <a href="https://developers.brandfetch.com/dashboard/logo-api" target="_blank" rel="noopener noreferrer" class="underline">Logo API</a>.'
+        setup_step_3: 'Нажмите на иконку глаза в разделе «Your Client ID», чтобы показать ваш Client ID, и вставьте его ниже.'
+        label: Client ID
+        placeholder: Введите ваш Client ID здесь
+        title: Настройки Brand Fetch
+        high_res_label: Включить логотипы высокого разрешения
+        high_res_description: Если включено, логотипы будут загружаться в разрешении 120x120 вместо 40x40. Это обеспечивает чёткие изображения на экранах с высокой плотностью пикселей.
+      openai_settings:
+        description: Введите токен доступа и при необходимости настройте пользовательского провайдера, совместимого с OpenAI
+        env_configured_message: Успешно настроено через переменные среды.
+        access_token_label: Токен доступа
+        access_token_placeholder: Введите токен доступа здесь
+        uri_base_label: Базовый URL API (необязательно)
+        uri_base_placeholder: "https://api.openai.com/v1 (по умолчанию)"
+        model_label: Модель (необязательно)
+        model_placeholder: "gpt-4.1 (по умолчанию)"
+        json_mode_label: Режим JSON
+        json_mode_auto: Авто (рекомендуется)
+        json_mode_strict: Строгий (оптимально для thinking-моделей)
+        json_mode_none: Нет (оптимально для стандартных моделей)
+        json_mode_json_object: Объект JSON
+        json_mode_help: "Строгий режим лучше всего подходит для thinking-моделей (qwen-thinking, deepseek-reasoner). Режим «Нет» лучше для стандартных моделей (llama, mistral, gpt-oss)."
+        budget_heading: Бюджет токенов
+        budget_description: Применяется ко всем вызовам LLM — история чата, автокатегоризация, определение продавца и обработка PDF. Значения по умолчанию консервативны для локальных моделей с малым контекстом. Увеличьте для облачных моделей с большим окном контекста.
+        context_window_label: Окно контекста (необязательно)
+        context_window_help: "Общее количество токенов, принимаемых моделью. По умолчанию: 2048 — увеличьте до 8192+ для облачного OpenAI или локальных моделей с большим контекстом."
+        max_response_tokens_label: Максимум токенов ответа (необязательно)
+        max_response_tokens_help: "Токены, зарезервированные для ответа модели. По умолчанию: 512. Уменьшите, чтобы освободить место для более длинной истории."
+        max_items_per_call_label: Максимум элементов в пакете (необязательно)
+        max_items_per_call_help: "Верхний предел для пакетов автокатегоризации / определения продавца. По умолчанию: 25. Большие пакеты автоматически разбиваются под размер окна контекста."
+        title: OpenAI
+      yahoo_finance_settings:
+        title: Yahoo Finance
+        description: Yahoo Finance предоставляет бесплатный доступ к ценам акций, обменным курсам и финансовым данным без API-ключа.
+        status_active: Yahoo Finance активен и работает
+        status_inactive: Подключение к Yahoo Finance не удалось
+        connection_failed: Не удалось подключиться к Yahoo Finance
+        troubleshooting: Проверьте интернет-соединение и настройки брандмауэра. Yahoo Finance может быть временно недоступен.
+      tiingo_settings:
+        title: Tiingo
+        description: Введите API-токен, предоставленный Tiingo. Бесплатный тариф поддерживает 50 уникальных символов в час с историей более 30 лет.
+        env_configured_message: Успешно настроено через переменную среды TIINGO_API_KEY.
+        label: API-токен
+        placeholder: Введите ваш API-токен Tiingo здесь
+        show_details: "(показать детали)"
+        step_1_html: 'Посетите <a href="https://www.tiingo.com" target="_blank" rel="noopener noreferrer" class="underline">tiingo.com</a> и создайте бесплатный аккаунт.'
+        step_2_html: 'Перейдите на страницу <a href="https://www.tiingo.com/account/api/token" target="_blank" rel="noopener noreferrer" class="underline">API Token</a>.'
+        step_3: Скопируйте API-токен и вставьте его ниже.
+      eodhd_settings:
+        title: EODHD
+        description: Введите API-токен, предоставленный EODHD. Поддерживает европейские ETF на LSE, XETRA и других международных биржах.
+        env_configured_message: Успешно настроено через переменную среды EODHD_API_KEY.
+        label: API-токен
+        placeholder: Введите ваш API-токен EODHD здесь
+        show_details: "(показать детали)"
+        step_1_html: 'Посетите <a href="https://eodhd.com/register" target="_blank" rel="noopener noreferrer" class="underline">eodhd.com</a> и создайте бесплатный аккаунт.'
+        step_2_html: 'Перейдите в <a href="https://eodhd.com/cp/dashboard" target="_blank" rel="noopener noreferrer" class="underline">Панель управления</a>, чтобы найти ваш API-токен.'
+        step_3: Скопируйте API-токен и вставьте его ниже.
+        rate_limit_warning: "Бесплатный тариф EODHD ограничен 20 API-запросами в день. Лучше всего использовать как дополнительного провайдера для европейских ETF, недоступных у других провайдеров."
+      alpha_vantage_settings:
+        title: Alpha Vantage
+        description: Введите API-ключ от Alpha Vantage. Поддерживает европейские ETF на Лондонской фондовой бирже, XETRA и других биржах.
+        env_configured_message: Успешно настроено через переменную среды ALPHA_VANTAGE_API_KEY.
+        label: API-ключ
+        placeholder: Введите ваш API-ключ Alpha Vantage здесь
+        show_details: "(показать детали)"
+        step_1_html: 'Посетите <a href="https://www.alphavantage.co/support/#api-key" target="_blank" rel="noopener noreferrer" class="underline">alphavantage.co</a> и получите бесплатный API-ключ.'
+        step_2: Скопируйте API-ключ и вставьте его ниже.
+        rate_limit_warning: "Бесплатный тариф Alpha Vantage ограничен 25 API-запросами в день. Лучше всего использовать как дополнительного провайдера для европейских ETF, недоступных у других провайдеров."
+        no_health_check_note: "Проверка работоспособности соединения недоступна для этого провайдера из-за строгого лимита запросов."
+      twelve_data_settings:
+        api_calls_used: "%{used} / %{limit} API-запросов использовано за день (%{percentage})"
+        description: Введите API-ключ, предоставленный Twelve Data
+        env_configured_message: Успешно настроено через переменную среды TWELVE_DATA_API_KEY.
+        label: API-ключ
+        placeholder: Введите ваш API-ключ здесь
+        show_details: "(показать детали)"
+        step_1_html: 'Посетите <a href="https://twelvedata.com/register" target="_blank" rel="noopener noreferrer" class="underline">twelvedata.com</a> и создайте бесплатный аккаунт разработчика Twelve Data.'
+        step_2_html: 'Перейдите на страницу <a href="https://twelvedata.com/account/api-keys" target="_blank" rel="noopener noreferrer" class="underline">API Keys</a>.'
+        step_3: Откройте ваш секретный ключ и вставьте его ниже.
+        plan: "тариф %{plan}"
+        plan_upgrade_warning_title: Некоторые тикеры требуют платного тарифа
+        plan_upgrade_warning_description: Следующие тикеры в вашем портфеле не могут синхронизировать цены с вашим текущим тарифом Twelve Data.
+        requires_plan: требуется тариф %{plan}
+        view_pricing: Посмотреть тарифы Twelve Data
+        title: Twelve Data
+      update:
+        failure: Недопустимое значение настройки
+        success: Настройки сохранены
+        invalid_onboarding_state: Недопустимое состояние регистрации
+        invalid_sync_time: "Неверный формат времени синхронизации. Используйте формат ЧЧ:ММ (например, 02:30)."
+        invalid_llm_budget: "%{field} должно быть целым числом ≥ %{minimum}."
+        scheduler_sync_failed: Настройки сохранены, но не удалось обновить расписание синхронизации. Попробуйте ещё раз или проверьте журналы сервера.
+      disconnect_external_assistant:
+        external_assistant_disconnected: Внешний ассистент отключён
+      clear_cache:
+        cache_cleared: Кэш данных очищен. Это может занять несколько минут.
+      not_authorized: У вас нет прав для выполнения этого действия
+      ensure_super_admin_for_onboarding:
+        not_authorized: У вас нет прав для выполнения этого действия
+      sync_auto_sync_scheduler!:
+        scheduler_sync_failed: Настройки сохранены, но не удалось обновить расписание синхронизации. Попробуйте ещё раз или проверьте журналы сервера.
+      sync_settings:
+        auto_sync_label: Включить автоматическую синхронизацию
+        auto_sync_description: Если включено, все счета будут автоматически синхронизироваться ежедневно в указанное время.
+        auto_sync_time_label: "Время синхронизации (ЧЧ:ММ)"
+        auto_sync_time_description: Укажите время суток для автоматической синхронизации.
+        include_pending_label: Включать ожидающие транзакции
+        include_pending_description: Если включено, ожидающие (неподтверждённые) транзакции будут импортированы и автоматически сверены после проведения. Отключите, если ваш банк предоставляет недостоверные данные об ожидающих транзакциях.
+        env_configured_message: Этот параметр отключён, так как задана переменная среды провайдера (SIMPLEFIN_INCLUDE_PENDING или PLAID_INCLUDE_PENDING). Удалите её, чтобы включить этот параметр.

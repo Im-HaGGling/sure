@@ -1,0 +1,43 @@
+---
+ru:
+  family_exports:
+    access_denied: Доступ запрещён
+    create:
+      success: Экспорт запущен. Вы сможете скачать файл в ближайшее время.
+    delete_confirmation: Вы уверены, что хотите удалить этот экспорт? Это действие нельзя отменить.
+    delete_failed_confirmation: Вы уверены, что хотите удалить этот неудавшийся экспорт?
+    destroy:
+      success: Экспорт успешно удалён
+    export_not_ready: Экспорт ещё не готов к скачиванию
+    exporting: Экспортируется...
+    new:
+      dialog_title: Экспорт данных
+      dialog_subtitle: Скачайте все ваши финансовые данные
+      whats_included: "Что включено:"
+      accounts_and_balances: Все счета и балансы
+      transaction_history: История транзакций
+      investment_trades: Инвестиционные сделки
+      categories_tags_rules: Категории, теги и правила
+      note_label: Примечание
+      note_description: Этот экспорт включает все ваши данные, однако только часть из них можно импортировать обратно через функцию импорта CSV. Поддерживается импорт счетов, транзакций (с категорией и тегами) и сделок. Остальные данные не могут быть импортированы и предназначены только для вашего архива.
+      cancel: Отмена
+      export_data: Экспортировать данные
+    index:
+      title: Экспорты
+      new: Новый экспорт
+    table:
+      title: Экспорты
+      header:
+        date: Дата
+        filename: Имя файла
+        status: Статус
+        actions: Действия
+      row:
+        status:
+          in_progress: В процессе
+          complete: Завершено
+          failed: Ошибка
+        actions:
+          delete: Удалить
+          download: Скачать
+      empty: Экспортов пока нет.

@@ -1,0 +1,350 @@
+---
+ru:
+  transactions:
+    bulk_updates:
+      new:
+        cancel: Отмена
+        category_label: Категория
+        category_prompt: Выберите категорию
+        date_label: Дата
+        header_title: Редактировать транзакции
+        merchant_label: Продавец
+        merchant_prompt: Выберите продавца
+        name_label: Название
+        name_placeholder: Введите название, которое будет применено к выбранным транзакциям
+        none: "(нет)"
+        notes_label: Заметки
+        notes_placeholder: Введите заметку, которая будет применена к выбранным транзакциям
+        overview: Обзор
+        save: Сохранить
+        tags_label: Теги
+        transactions_section: Транзакции
+    unknown_name: Неизвестная транзакция
+    selection_bar:
+      duplicate: Дублировать
+      edit: Редактировать
+      selected: выбрано
+    form:
+      details: Детали
+      account: Счёт
+      account_prompt: Выберите счёт
+      amount: Сумма
+      category: Категория
+      category_label: Категория
+      category_prompt: Выберите категорию
+      date: Дата
+      description: Описание
+      description_placeholder: Описать транзакцию
+      expense: Расход
+      income: Доход
+      merchant_label: Продавец
+      none: (нет)
+      note_label: Заметки
+      note_placeholder: Введите заметку
+      submit: Добавить транзакцию
+      tags_label: Теги
+      transfer: Перевод
+    create:
+      created: Транзакция создана
+    update:
+      updated: Транзакция обновлена
+    new:
+      new_transaction: Новая транзакция
+    show:
+      keep_both: "Нет, оставить оба"
+      loan_payment: Платёж по кредиту
+      mark_recurring: Отметить как регулярную
+      mark_recurring_subtitle: Отслеживать как регулярную транзакцию. Отклонение суммы рассчитывается автоматически на основе аналогичных транзакций за последние 6 месяцев.
+      mark_recurring_title: Регулярная транзакция
+      merge_duplicate: "Да, объединить"
+      potential_duplicate_description: Эта ожидаемая транзакция может совпадать с проведённой транзакцией ниже. Если это так, объедините их, чтобы избежать двойного учёта.
+      potential_duplicate_title: Обнаружен возможный дубликат
+      transfer: Перевод
+      account_label: Счёт
+      amount: Сумма
+      category_label: Категория
+      date_label: Дата
+      delete: Удалить
+      delete_subtitle: Это безвозвратно удалит транзакцию, повлияет на исторические балансы и не может быть отменено.
+      delete_title: Удалить транзакцию
+      details: Детали
+      attachments: Вложения
+      exclude: Исключить
+      exclude_description: Исключённые транзакции будут убраны из расчётов бюджета и отчётов.
+      activity_type: Тип операции
+      activity_type_description: "Тип инвестиционной операции (Покупка, Продажа, Дивиденд и т.д.). Определяется автоматически или задаётся вручную."
+      one_time_title: "Разовый %{type}"
+      one_time_description: Разовые транзакции будут исключены из некоторых расчётов бюджета и отчётов, чтобы показать действительно важное.
+      convert_to_trade_title: Преобразовать в сделку с ценной бумагой
+      convert_to_trade_description: Преобразовать эту транзакцию в сделку покупки или продажи с деталями ценной бумаги для отслеживания портфеля.
+      convert_to_trade_button: Преобразовать в сделку
+      transfer_matcher_description: Связать эту транзакцию с соответствующей в другом счёте.
+      pending_duplicate_merger_title: Дубликат проведённой транзакции?
+      pending_duplicate_merger_description: Вручную объединить эту ожидаемую транзакцию с проведённой версией.
+      pending_duplicate_merger_button: Открыть объединение
+      merchant_label: Продавец
+      name_label: Название
+      nature: Тип
+      none: "(нет)"
+      note_label: Заметки
+      note_placeholder: Введите заметку
+      overview: Обзор
+      settings: Настройки
+      tags_label: Теги
+      tab_transactions: Транзакции
+      tab_upcoming: Предстоящие
+      uncategorized: "(без категории)"
+      additional_details: "Дополнительные сведения"
+      payee: "Получатель"
+      description: "Описание"
+      memo: "Примечание"
+      provider_extras: "Данные провайдера"
+      transfer_or_debt_payment: "Перевод или погашение долга?"
+      open_matcher: "Открыть сопоставление"
+      convert: "Преобразовать"
+    activity_labels:
+      buy: Покупка
+      sell: Продажа
+      sweep_in: Зачисление
+      sweep_out: Списание
+      dividend: Дивиденд
+      reinvestment: Реинвестирование
+      interest: Проценты
+      fee: Комиссия
+      transfer: Перевод
+      contribution: Взнос
+      withdrawal: Вывод
+      exchange: Обмен
+      other: Другое
+    mark_recurring: Отметить как регулярную
+    mark_recurring_subtitle: Отслеживать как регулярную транзакцию. Отклонение суммы рассчитывается автоматически на основе аналогичных транзакций за последние 6 месяцев.
+    mark_recurring_title: Регулярная транзакция
+    potential_duplicate_title: Обнаружен возможный дубликат
+    potential_duplicate_description: Эта ожидаемая транзакция может совпадать с проведённой транзакцией ниже. Если это так, объедините их, чтобы избежать двойного учёта.
+    merge_duplicate: "Да, объединить"
+    keep_both: "Нет, оставить оба"
+    split_parent_row:
+      split_label: "Разбивка"
+    transfer_match:
+      auto_matched: Сопоставлено автоматически
+      auto_matched_short: Авто
+      confirm_match: Подтвердить сопоставление
+      payment_confirmed: Платёж подтверждён
+      reject_match: Отклонить сопоставление
+      transfer_confirmed: Перевод подтверждён
+    transaction:
+      pending: Ожидается
+      pending_tooltip: Ожидаемая транзакция — может измениться после проведения
+      linked_with_provider: "Связано с %{provider}"
+      activity_type_tooltip: Тип инвестиционной операции
+      possible_duplicate: Дубликат?
+      potential_duplicate_tooltip: Это может быть дубликатом другой транзакции
+      review_recommended: Проверить
+      review_recommended_tooltip: Большое расхождение суммы — рекомендуется проверить, не является ли это дубликатом
+      split: Разбивка
+      split_tooltip: Эта транзакция разбита на несколько записей
+      split_child_tooltip: Часть разбитой транзакции
+    merge_duplicate:
+      success: Транзакции успешно объединены
+      failure: Не удалось объединить транзакции
+    dismiss_duplicate:
+      success: Оставлены как отдельные транзакции
+      failure: Не удалось отклонить предложение о дубликате
+    pending_duplicate_merge:
+      possible_duplicate: Дубликат?
+      possible_duplicate_short: Дубл?
+      review_recommended: Проверить
+      review_recommended_short: Пров
+      confirm_title: "Объединить с проведённой транзакцией (%{posted_amount})"
+      reject_title: Оставить как отдельные транзакции
+    summary:
+      total_transactions: Всего транзакций
+      income: Доход
+      expenses: Расходы
+      inflow: Поступления
+      outflow: Списания
+    header:
+      edit_categories: Редактировать категории
+      edit_imports: Редактировать импорты
+      edit_merchants: Редактировать продавцов
+      edit_tags: Редактировать теги
+      import: Импорт
+    index:
+      title: "Транзакции"
+      transaction: транзакция
+      transactions: транзакции
+      import: Импорт
+      new_rule: "Новое правило"
+      edit_rules: "Редактировать правила"
+      edit_categories: "Редактировать категории"
+      edit_tags: "Редактировать теги"
+      edit_merchants: "Редактировать продавцов"
+      edit_imports: "Редактировать импорты"
+      new_transaction: "Новая транзакция"
+      categorize_button:
+        one: "Категоризировать (%{count})"
+        few: "Категоризировать (%{count})"
+        many: "Категоризировать (%{count})"
+        other: "Категоризировать (%{count})"
+    categorizes:
+      show:
+        exit: "Выйти"
+        skip: "Пропустить"
+        remaining:
+          one: "Осталась %{count} транзакция без категории"
+          few: "Осталось %{count} транзакции без категории"
+          many: "Осталось %{count} транзакций без категории"
+          other: "Осталось %{count} транзакций без категории"
+        transaction_count:
+          one: "%{count} транзакция"
+          few: "%{count} транзакции"
+          many: "%{count} транзакций"
+          other: "%{count} транзакций"
+        transactions_hint: "Снимите флажок, чтобы исключить транзакцию, или назначьте ей другую категорию прямо в строке."
+        assign_category: "Назначить категорию"
+        assign_category_prompt: "→ назначить"
+        filter_placeholder: "Поиск категорий..."
+        col_transaction: "Транзакция"
+        col_date: "Дата"
+        col_amount: "Сумма"
+        col_category: "Категория"
+        type_income: "Доход"
+        type_expense: "Расход"
+        create_rule_label: "Создать правило категоризации"
+        rule_description_prefix: "Будущие транзакции типа %{type} с названием, содержащим"
+        rule_description_suffix: "также должны получить эту категорию."
+        no_categories: "Нет подходящих категорий"
+        all_done: "Все транзакции категоризированы"
+      create:
+        categorized:
+          one: "%{count} транзакция категоризирована"
+          few: "%{count} транзакции категоризированы"
+          many: "%{count} транзакций категоризировано"
+          other: "%{count} транзакций категоризировано"
+        rule_creation_failed: "Транзакции категоризированы, но правило не удалось создать (возможно, оно уже существует)."
+      entry_row:
+        include_checkbox: "Включить %{name}"
+        assign_category_select: "Назначить категорию для %{name}"
+    list:
+      drag_drop_title: Перетащите CSV для импорта
+      drag_drop_subtitle: Загрузить транзакции напрямую
+      transaction: транзакция
+      transactions: транзакции
+    toggle_recurring_section: Показать/скрыть предстоящие регулярные транзакции
+    search:
+      filters:
+        account: Счёт
+        date: Дата
+        type: Тип
+        status: Статус
+        amount: Сумма
+        category: Категория
+        tag: Тег
+        merchant: Продавец
+    convert_to_trade:
+      title: Преобразовать в сделку с ценной бумагой
+      description: Преобразовать эту транзакцию в сделку с деталями ценной бумаги
+      date_label: "Дата:"
+      account_label: "Счёт:"
+      amount_label: "Сумма:"
+      security_label: Ценная бумага
+      security_prompt: Выберите ценную бумагу...
+      security_custom: "+ Ввести тикер вручную"
+      security_not_listed_hint: "Не нашли свою ценную бумагу? Выберите «Ввести тикер вручную» внизу списка."
+      ticker_placeholder: AAPL
+      ticker_hint: "Введите тикер акции/ETF (например, AAPL, MSFT)"
+      ticker_search_placeholder: Поиск тикера...
+      ticker_search_hint: "Ищите по тикеру или названию компании, или введите произвольный тикер"
+      price_mismatch_title: Цена может не совпадать
+      price_mismatch_message: "Ваша цена (%{entered_price}/акция) значительно отличается от текущей рыночной цены %{ticker} (%{market_price}). Если это кажется неверным, возможно, выбрана неправильная ценная бумага — попробуйте «Ввести тикер вручную», чтобы указать правильную."
+      quantity_label: Количество (акции)
+      quantity_placeholder: "например, 20"
+      quantity_hint: Количество проданных/купленных акций
+      price_label: Цена за акцию
+      price_placeholder: "например, 52.15"
+      price_hint: "Цена за акцию (%{currency})"
+      qty_or_price_hint: "Введите количество ИЛИ цену. Второе значение будет рассчитано из суммы транзакции (%{amount})."
+      trade_type_label: Тип сделки
+      trade_type_hint: Покупка или продажа акций ценной бумаги
+      exchange_label: Биржа (необязательно)
+      exchange_placeholder: XNAS
+      exchange_hint: Оставьте пустым для автоопределения
+      cancel: Отмена
+      submit: Преобразовать в сделку
+      success: Транзакция преобразована в сделку
+      conversion_note: "Преобразовано из транзакции: %{original_name} (%{original_date})"
+      errors:
+        not_investment_account: В сделки можно преобразовывать только транзакции из инвестиционных счетов
+        already_converted: Эта транзакция уже преобразована или исключена
+        enter_ticker: Введите тикер
+        security_not_found: Выбранная ценная бумага больше не существует. Выберите другую.
+        select_security: Выберите или введите ценную бумагу
+        enter_qty_or_price: Введите количество или цену за акцию. Второе значение будет рассчитано из суммы транзакции.
+        invalid_qty_or_price: Неверное количество или цена. Введите корректные положительные значения.
+        conversion_failed: "Не удалось преобразовать транзакцию: %{error}"
+        unexpected_error: "Непредвиденная ошибка при преобразовании: %{error}"
+    searches:
+      filters:
+        date_filter:
+          start_date: "Дата начала"
+          end_date: "Дата окончания"
+        amount_filter:
+          equal_to: Равно
+          greater_than: Больше
+          less_than: Меньше
+          placeholder: '0'
+        badge:
+          expense: Расход
+          income: Доход
+          on_or_after: "с %{date}"
+          on_or_before: "по %{date}"
+          transfer: Перевод
+          confirmed: Подтверждено
+          pending: Ожидается
+        type_filter:
+          expense: Расход
+          income: Доход
+          transfer: Перевод
+        status_filter:
+          confirmed: Подтверждено
+          pending: Ожидается
+      menu:
+        account_filter: Счёт
+        amount_filter: Сумма
+        apply: Применить
+        cancel: Отмена
+        category_filter: Категория
+        clear_filters: Сбросить фильтры
+        date_filter: Дата
+        merchant_filter: Продавец
+        status_filter: Статус
+        tag_filter: Тег
+        type_filter: Тип
+      search:
+        equal_to: равно
+        greater_than: больше
+        less_than: меньше
+      form:
+        toggle_selection_checkboxes: Выбрать/снять все флажки
+        search_placeholder: "Поиск транзакций ..."
+        filter: "Фильтр"
+    attachments:
+      cannot_exceed: "Нельзя прикрепить более %{count} файлов к транзакции"
+      uploaded_one: "Вложение успешно загружено"
+      uploaded_many: "%{count} вложений успешно загружено"
+      failed_upload: "Не удалось загрузить вложение: %{error}"
+      no_files_selected: "Файлы для загрузки не выбраны"
+      attachment_deleted: "Вложение успешно удалено"
+      failed_delete: "Не удалось удалить вложение: %{error}"
+      upload_failed: "Не удалось загрузить вложение. Попробуйте снова или обратитесь в поддержку."
+      delete_failed: "Не удалось удалить вложение. Попробуйте снова или обратитесь в поддержку."
+      upload: "Загрузить"
+      no_attachments: "Вложений пока нет"
+      select_up_to: "Выберите до %{count} файлов (изображения или PDF, не более %{size} МБ каждый) • %{used} из %{count} использовано"
+      files:
+        one: "Файл (1)"
+        few: "Файлы (%{count})"
+        many: "Файлов (%{count})"
+        other: "Файлов (%{count})"
+      browse_to_add: "Выбрать файлы"
+      max_reached: "Достигнут максимальный лимит файлов (%{count}/%{max}). Удалите существующий файл, чтобы загрузить новый."

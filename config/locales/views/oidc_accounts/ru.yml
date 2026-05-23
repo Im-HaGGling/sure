@@ -1,0 +1,42 @@
+---
+ru:
+  oidc_accounts:
+    link:
+      no_pending_oidc: Ожидающая аутентификация OIDC не найдена
+      title_link: Привязать аккаунт OIDC
+      title_create: Создать аккаунт
+      verify_heading: Подтвердите вашу личность
+      verify_description_html: "Чтобы привязать ваш аккаунт %{provider}%{email_suffix}, подтвердите свою личность, введя пароль."
+      email_suffix_html: " (<strong>%{email}</strong>)"
+      email_label: Электронная почта
+      email_placeholder: Введите вашу электронную почту
+      password_label: Пароль
+      password_placeholder: Введите ваш пароль
+      verify_hint: Это гарантирует, что только вы сможете привязывать внешние аккаунты к своему профилю.
+      submit_link: Привязать аккаунт
+      create_heading: Создать новый аккаунт
+      create_description_html: "Аккаунт с адресом электронной почты <strong>%{email}</strong> не найден. Нажмите ниже, чтобы создать новый аккаунт с помощью вашей учётной записи %{provider}."
+      info_email: "Электронная почта:"
+      info_name: "Имя:"
+      submit_create: Создать аккаунт
+      submit_accept_invitation: Принять приглашение
+      account_creation_disabled: Создание новых аккаунтов через единый вход отключено. Обратитесь к администратору для создания аккаунта.
+      cancel: Отмена
+    create_link:
+      no_pending_oidc: Ожидающая аутентификация OIDC не найдена
+    new_user:
+      no_pending_oidc: Ожидающая аутентификация OIDC не найдена
+      title: Завершите создание аккаунта
+      heading: Создайте ваш аккаунт
+      description: Подтвердите ваши данные для завершения создания аккаунта с помощью вашей учётной записи %{provider}.
+      email_label: Электронная почта (от SSO-провайдера)
+      first_name_label: Имя
+      first_name_placeholder: Введите ваше имя
+      last_name_label: Фамилия
+      last_name_placeholder: Введите вашу фамилию
+      submit: Создать аккаунт
+      cancel: Отмена
+    create_user:
+      no_pending_oidc: Ожидающая аутентификация OIDC не найдена
+      account_creation_disabled: Создание аккаунтов через SSO отключено. Обратитесь к администратору.
+      account_created: "Добро пожаловать! Ваш аккаунт создан."

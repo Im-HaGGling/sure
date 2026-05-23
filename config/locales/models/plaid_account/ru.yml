@@ -1,0 +1,7 @@
+---
+ru:
+  activerecord:
+    errors:
+      models:
+        plaid_account:
+          no_balance: "Аккаунт Plaid должен иметь текущий или доступный баланс"

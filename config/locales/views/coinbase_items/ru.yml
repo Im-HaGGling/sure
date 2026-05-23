@@ -1,0 +1,88 @@
+---
+ru:
+  coinbase_items:
+    create:
+      default_name: Coinbase
+      success: Успешно подключено к Coinbase! Ваши счета синхронизируются.
+    update:
+      success: Конфигурация Coinbase успешно обновлена.
+    destroy:
+      success: Подключение к Coinbase запланировано для удаления.
+    setup_accounts:
+      title: Импортировать кошельки Coinbase
+      subtitle: Выберите кошельки для отслеживания
+      instructions: Выберите кошельки, которые хотите импортировать. Невыбранные кошельки останутся доступными, если вы захотите добавить их позже.
+      no_accounts: Все кошельки уже импортированы.
+      accounts_count:
+        one: "%{count} кошелёк доступен"
+        few: "%{count} кошелька доступно"
+        many: "%{count} кошельков доступно"
+        other: "%{count} кошельков доступно"
+      select_all: Выбрать все
+      import_selected: Импортировать выбранные
+      cancel: Отмена
+      creating: Импортирование...
+    complete_account_setup:
+      success:
+        one: "Импортирован %{count} кошелёк"
+        few: "Импортировано %{count} кошелька"
+        many: "Импортировано %{count} кошельков"
+        other: "Импортировано %{count} кошельков"
+      none_selected: Кошельки не выбраны
+      no_accounts: Нет кошельков для импорта
+    coinbase_item:
+      provider_name: Coinbase
+      syncing: Синхронизация...
+      reconnect: Требуется обновление учётных данных
+      deletion_in_progress: Удаление...
+      sync_status:
+        no_accounts: Счета не найдены
+        all_synced:
+          one: "%{count} счёт синхронизирован"
+          few: "%{count} счёта синхронизировано"
+          many: "%{count} счетов синхронизировано"
+          other: "%{count} счетов синхронизировано"
+        partial_sync: "%{linked_count} синхронизировано, %{unlinked_count} требуют настройки"
+      status: "Последняя синхронизация %{timestamp} назад"
+      status_with_summary: "Последняя синхронизация %{timestamp} назад - %{summary}"
+      status_never: Никогда не синхронизировалось
+      update_credentials: Обновить учётные данные
+      delete: Удалить
+      no_accounts_title: Счета не найдены
+      no_accounts_message: Ваши кошельки Coinbase появятся здесь после синхронизации.
+      setup_needed: Кошельки готовы к импорту
+      setup_description: Выберите кошельки Coinbase, которые хотите отслеживать.
+      setup_action: Импортировать кошельки
+      import_wallets_menu: Импортировать кошельки
+      more_wallets_available:
+        one: "%{count} кошелёк доступен для импорта"
+        few: "%{count} кошелька доступно для импорта"
+        many: "%{count} кошельков доступно для импорта"
+        other: "%{count} кошельков доступно для импорта"
+    select_existing_account:
+      title: Привязать счёт Coinbase
+      no_accounts_found: Счета Coinbase не найдены.
+      wait_for_sync: Дождитесь завершения синхронизации Coinbase
+      check_provider_health: Проверьте правильность ваших API-ключей Coinbase
+      balance: Баланс
+      currently_linked_to: "Текущая привязка: %{account_name}"
+      link: Привязать
+      cancel: Отмена
+    link_existing_account:
+      success: Счёт успешно привязан к Coinbase
+      errors:
+        only_manual: К Coinbase можно привязывать только ручные счета
+        invalid_coinbase_account: Недействительный счёт Coinbase
+  coinbase_item:
+    syncer:
+      checking_credentials: Проверка учётных данных...
+      credentials_invalid: Недействительные API-ключи. Пожалуйста, проверьте ваш API-ключ и секрет.
+      importing_accounts: Импорт счетов из Coinbase...
+      checking_configuration: Проверка конфигурации счёта...
+      accounts_need_setup:
+        one: "%{count} счёт требует настройки"
+        few: "%{count} счёта требуют настройки"
+        many: "%{count} счетов требуют настройки"
+        other: "%{count} счетов требуют настройки"
+      processing_accounts: Обработка данных счёта...
+      calculating_balances: Расчёт балансов...

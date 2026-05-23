@@ -1,0 +1,8 @@
+---
+ru:
+  invitation_mailer:
+    invite_email:
+      accept_button: Принять приглашение
+      body: "%{inviter} пригласил(а) вас присоединиться к %{family} %{moniker} в %{product_name}!"
+      expiry_notice: Это приглашение истечёт через %{days} дн.
+      greeting: Добро пожаловать в %{product_name}!

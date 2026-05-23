@@ -1,0 +1,96 @@
+---
+ru:
+  providers:
+    ibkr:
+      name: Interactive Brokers
+      connection_description: Подключить отчёт Flex Web Service от Interactive Brokers
+      institution_name: Interactive Brokers
+  ibkr_items:
+    defaults:
+      name: Interactive Brokers
+    ibkr_item:
+      deletion_in_progress: Удаление выполняется
+      flex_web_service: Flex Web Service
+      syncing: Синхронизация
+      requires_update: Требуется обновление учётных данных
+      error: Ошибка
+      synced: Синхронизировано %{time} назад. %{summary}.
+      never_synced: Никогда не синхронизировалось.
+      setup_accounts: Настроить счета
+      delete: Удалить
+      accounts_need_setup: Счета требуют настройки
+      accounts_need_setup_description: Некоторые счета из IBKR необходимо привязать к счетам Sure.
+      no_accounts_discovered: Счета IBKR ещё не обнаружены.
+      no_accounts_discovered_description: Запустите синхронизацию после настройки Flex-запроса для обнаружения счетов.
+    setup_accounts:
+      page_title: Настройка счетов Interactive Brokers
+      dialog_title: Настройте ваши счета Interactive Brokers
+      subtitle: Выберите брокерские счета IBKR для привязки.
+      info_box:
+        title: Импорт через IBKR Flex Query
+        items:
+          item_1: Активы с текущими ценами и количеством
+          item_2: Стоимость приобретения по позиции
+          item_3: Сделки, дивиденды, комиссии, пополнения и снятия
+        warning: История операций ограничена периодом отчёта Flex Query
+      status:
+        fetching_accounts: Получение счетов из Interactive Brokers...
+        no_accounts_found_title: Счета не найдены.
+        no_accounts_found_description: Sure не нашёл счетов IBKR в последнем отчёте Flex.
+      available_accounts:
+        title: Доступные счета
+        account_type_investment: Инвестиционный
+        account_summary: "%{account_type} • Баланс: %{balance}"
+        account_id: "ID счёта: %{account_id}"
+      link_existing:
+        description: Или привяжите обнаруженный счёт IBKR к существующему ручному инвестиционному счёту.
+        manual_account_option: "%{name} (%{balance})"
+        select_prompt: Выберите счёт...
+      linked_accounts:
+        title: Уже привязано
+        linked_to_html: "Привязано к: %{account}"
+      buttons:
+        refresh: Обновить
+        cancel: Отмена
+        back_to_settings: Вернуться в настройки
+        create_selected_accounts: Создать выбранные счета
+        link: Привязать
+        done: Готово
+    sync_status:
+      no_accounts: Счета IBKR ещё не обнаружены
+      all_linked:
+        one: "1 счёт привязан"
+        few: "%{count} счёта привязано"
+        many: "%{count} счетов привязано"
+        other: "%{count} счетов привязано"
+      partial: "%{linked} привязано, %{unlinked} требуют настройки"
+    select_existing_account:
+      title: Привязать счёт Interactive Brokers
+      no_accounts_available: Непривязанные счета Interactive Brokers пока недоступны.
+      run_sync_hint: "Запустите синхронизацию в разделе Настройки > Провайдеры после обновления Flex-запроса."
+      wait_for_sync: Дождитесь завершения синхронизации обнаружения счетов.
+      balance: Баланс
+      link: Привязать
+      cancel: Отмена
+    create:
+      success: Interactive Brokers успешно настроен.
+    update:
+      success: Конфигурация Interactive Brokers успешно обновлена.
+    destroy:
+      success: Подключение Interactive Brokers запланировано для удаления.
+    select_accounts:
+      not_configured: Interactive Brokers не настроен.
+    link_existing_account:
+      not_found: Счёт или конфигурация Interactive Brokers не найдены.
+      only_manual_investment: К Interactive Brokers можно привязывать только ручные инвестиционные счета.
+      already_linked: Этот счёт Interactive Brokers уже привязан.
+      success: Успешно привязано к счёту Interactive Brokers.
+      failed: Не удалось привязать счёт Interactive Brokers.
+    complete_account_setup:
+      success:
+        one: "Успешно создан %{count} счёт Interactive Brokers."
+        few: "Успешно создано %{count} счёта Interactive Brokers."
+        many: "Успешно создано %{count} счетов Interactive Brokers."
+        other: "Успешно создано %{count} счетов Interactive Brokers."
+      none_selected: Счета не выбраны.
+      none_created: Счета не созданы.

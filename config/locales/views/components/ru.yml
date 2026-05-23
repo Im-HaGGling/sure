@@ -1,0 +1,176 @@
+---
+ru:
+  UI:
+    account:
+      activity_feed:
+        toggle_selection_checkboxes: Переключить выбор
+      balance_reconciliation:
+        labels:
+          adjustments: Корректировки
+          buys: Покупки
+          change_in_brokerage_cash: Изменение денежных средств у брокера
+          change_in_holdings_market: Изменение активов (рыночная динамика цен)
+          change_in_holdings_trades: Изменение активов (покупки/продажи)
+          charges: Начисления
+          end_balance: Конечный баланс
+          end_principal: Конечная основная сумма
+          end_value: Конечная стоимость
+          final_balance: Итоговый баланс
+          final_principal: Итоговая основная сумма
+          final_value: Итоговая стоимость
+          market_changes: Рыночные изменения
+          net_cash_flow: Чистый денежный поток
+          net_principal_change: Изменение основной суммы
+          net_value_change: Изменение стоимости
+          payments: Платежи
+          sells: Продажи
+          start_balance: Начальный баланс
+          start_principal: Начальная основная сумма
+          start_value: Начальная стоимость
+        tooltips:
+          adjustments: Ручные сверки или прочие корректировки
+          adjustments_asset: Ручные корректировки стоимости или оценки
+          buys: Покупки криптовалюты за день
+          change_in_brokerage_cash: Чистое изменение денежных средств от пополнений, снятий и сделок
+          change_in_holdings_market: Изменение стоимости активов вследствие рыночной динамики цен
+          change_in_holdings_trades: Влияние на активы от покупки и продажи ценных бумаг
+          charges: Новые начисления за день
+          end_balance: Рассчитанный баланс после всех транзакций
+          end_balance_investment: Рассчитанный баланс после всей активности
+          end_principal: Рассчитанная основная сумма после всех транзакций
+          end_value: Рассчитанная стоимость после всех изменений
+          final_balance: Итоговый баланс счёта за день
+          final_balance_credit: Итоговая задолженность за день
+          final_balance_crypto: Итоговая стоимость криптовалютных активов за день
+          final_balance_investment: Итоговая стоимость портфеля за день
+          final_principal: Итоговая основная сумма за день
+          final_value: Итоговая стоимость актива за день
+          market_changes: Изменения стоимости вследствие рыночной динамики
+          net_cash_flow: Чистое изменение баланса от всех транзакций за день
+          net_principal_change: Выплаты основного долга и новые заимствования за день
+          net_value_change: Все изменения стоимости, включая улучшения и амортизацию
+          payments: Платежи по карте за день
+          sells: Продажи криптовалюты за день
+          start_balance: Баланс счёта на начало дня
+          start_balance_credit: Задолженность на начало дня
+          start_balance_crypto: Стоимость криптовалютных активов на начало дня
+          start_balance_investment: Общая стоимость портфеля на начало дня
+          start_principal: Основная сумма на начало дня
+          start_value: Стоимость актива на начало дня
+      chart:
+        no_data_available: "Данные недоступны"
+        title:
+          balance: Баланс
+          cash_value: Денежная стоимость
+          debt_balance: Баланс задолженности
+          estimated_property_value: Оценочная стоимость недвижимости
+          estimated_vehicle_value: Оценочная стоимость транспорта
+          holdings_value: Стоимость активов
+          remaining_principal_balance: Остаток основного долга
+          total_account_value: Общая стоимость счёта
+        views:
+          cash: Наличные
+          holdings: Активы
+          total_value: Общая стоимость
+        vs_available_history: по сравнению с доступной историей
+      activity_date:
+        balance_tooltip: "Баланс на конец дня после всех транзакций и корректировок"
+        no_balance_data: "Данные о балансе за эту дату недоступны"
+  ds:
+    alert:
+      variants:
+        info: Информация
+        success: Успешно
+        warning: Предупреждение
+        error: Ошибка
+        destructive: Ошибка
+    pill:
+      aria_label: "%{label}"
+      default_label: Предпросмотр
+    dialog:
+      close: Закрыть
+    popover:
+      avatar_default_label: Открыть меню
+    tooltip:
+      trigger_label: Подробнее
+    link:
+      opens_in_new_tab: (открывается в новой вкладке)
+  provider_sync_summary:
+    title: Сводка синхронизации
+    last_sync: "Последняя синхронизация: %{time_ago} назад"
+    accounts:
+      title: Счета
+      total: "Всего: %{count}"
+      linked: "Связано: %{count}"
+      unlinked: "Не связано: %{count}"
+      institutions: "Учреждений: %{count}"
+    transactions:
+      title: Транзакции
+      seen: "Обнаружено: %{count}"
+      imported: "Импортировано: %{count}"
+      updated: "Обновлено: %{count}"
+      skipped: "Пропущено: %{count}"
+      fetching: "Загрузка с биржи..."
+      protected:
+        one: "%{count} запись защищена (не перезаписана)"
+        few: "%{count} записи защищены (не перезаписаны)"
+        many: "%{count} записей защищено (не перезаписано)"
+        other: "%{count} записей защищено (не перезаписано)"
+      view_protected: Просмотреть защищённые записи
+    skip_reasons:
+      excluded: Исключено
+      user_modified: Изменено пользователем
+      import_locked: CSV-импорт
+      protected: Защищено
+    holdings:
+      title: Активы
+      found: "Найдено: %{count}"
+      processed: "Обработано: %{count}"
+    trades:
+      title: Сделки
+      imported: "Импортировано: %{count}"
+      skipped: "Пропущено: %{count}"
+      fetching: "Загрузка операций с биржи..."
+    health:
+      title: Состояние
+      view_error_details: Просмотреть детали ошибок
+      rate_limited: "Лимит запросов превышен %{time_ago}"
+      recently: недавно
+      errors: "Ошибок: %{count}"
+      pending_reconciled:
+        one: "%{count} дублирующаяся ожидающая транзакция сверена"
+        few: "%{count} дублирующихся ожидающих транзакции сверено"
+        many: "%{count} дублирующихся ожидающих транзакций сверено"
+        other: "%{count} дублирующихся ожидающих транзакций сверено"
+      view_reconciled: Просмотреть сверенные транзакции
+      duplicate_suggestions:
+        one: "%{count} возможный дубликат требует проверки"
+        few: "%{count} возможных дубликата требуют проверки"
+        many: "%{count} возможных дубликатов требуют проверки"
+        other: "%{count} возможных дубликатов требуют проверки"
+      view_duplicate_suggestions: Просмотреть предполагаемые дубликаты
+      stale_pending:
+        one: "%{count} устаревшая ожидающая транзакция (не учитывается в бюджетах)"
+        few: "%{count} устаревших ожидающих транзакции (не учитываются в бюджетах)"
+        many: "%{count} устаревших ожидающих транзакций (не учитываются в бюджетах)"
+        other: "%{count} устаревших ожидающих транзакций (не учитываются в бюджетах)"
+      view_stale_pending: Просмотреть затронутые счета
+      stale_pending_count:
+        one: "%{count} транзакция"
+        few: "%{count} транзакции"
+        many: "%{count} транзакций"
+        other: "%{count} транзакций"
+      stale_unmatched:
+        one: "%{count} ожидающая транзакция требует ручной проверки"
+        few: "%{count} ожидающих транзакции требуют ручной проверки"
+        many: "%{count} ожидающих транзакций требуют ручной проверки"
+        other: "%{count} ожидающих транзакций требуют ручной проверки"
+      view_stale_unmatched: Просмотреть транзакции, требующие проверки
+      stale_unmatched_count:
+        one: "%{count} транзакция"
+        few: "%{count} транзакции"
+        many: "%{count} транзакций"
+        other: "%{count} транзакций"
+      data_warnings: "Предупреждений о данных: %{count}"
+      notices: "Уведомлений: %{count}"
+      view_data_quality: Просмотреть детали качества данных

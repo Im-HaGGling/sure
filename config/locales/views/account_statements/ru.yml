@@ -1,0 +1,120 @@
+---
+ru:
+  account_statements:
+    account_tab:
+      coverage_title: Покрытие выписками
+      coverage_description: Исторические месяцы, подтверждённые загруженными выписками и проверками баланса.
+      coverage_range: "%{start} — %{end}"
+      empty: К этому счёту ещё не привязано ни одной выписки.
+      open_inbox: Входящие
+      statements_title: Выписки
+      year_label: Год покрытия
+    balance:
+      unknown: Неизвестно
+    coverage:
+      status:
+        ambiguous: Неоднозначно
+        covered: Покрыто
+        duplicate: Дубликат
+        mismatched: Несоответствие
+        missing: Отсутствует
+        not_expected: Не ожидается
+    create:
+      duplicates:
+        one: "1 дублирующаяся выписка была пропущена."
+        few: "%{count} дублирующиеся выписки были пропущены."
+        many: "%{count} дублирующихся выписок было пропущено."
+        other: "%{count} дублирующихся выписок было пропущено."
+      invalid_file_type: Загрузите выписку в формате PDF, CSV или XLSX в пределах допустимого размера.
+      no_files: Выберите хотя бы один файл выписки.
+      success:
+        one: "1 выписка загружена."
+        few: "%{count} выписки загружены."
+        many: "%{count} выписок загружено."
+        other: "%{count} выписок загружено."
+    destroy:
+      failure: Не удалось удалить выписку.
+      success: Выписка удалена.
+    form:
+      account_upload: Загрузить выписку
+      files_hint: "PDF, CSV или XLSX. Максимум %{max_size} МБ на файл."
+      files_label: Файлы выписок
+      inbox_upload: Загрузить
+    index:
+      account_label: Счёт
+      confidence: "Совпадение %{confidence}"
+      empty_linked: Привязанных выписок пока нет.
+      empty_unmatched: Входящие выписки отсутствуют.
+      leave_unmatched: Оставить без привязки
+      linked_title: Привязанные выписки
+      no_suggestion: Нет предложения
+      storage_used: Использовано хранилища
+      title: Хранилище выписок
+      unmatched_title: Непривязанные входящие
+      upload_description: Загружайте выписки во входящие или выберите счёт для немедленной привязки.
+      upload_title: Загрузить выписки
+    link:
+      no_account: Выберите счёт перед привязкой этой выписки.
+      success: "Выписка привязана к %{account}."
+    period:
+      unknown: Период неизвестен
+    reconciliation:
+      checks:
+        closing_balance: Конечный баланс
+        opening_balance: Начальный баланс
+        period_movement: Движение за период
+        unknown_check: Неизвестная проверка
+      matched: Совпадает
+      mismatched: Несоответствие
+      unavailable: Не проверено
+    reject:
+      success: Соответствие выписки отклонено.
+    show:
+      account_label: Счёт
+      account_last4_hint: Последние четыре цифры счёта
+      account_name_hint: Подсказка по названию счёта
+      closing_balance: Конечный баланс
+      currency: Валюта
+      delete: Удалить
+      difference: Разница
+      download: Скачать
+      institution_name_hint: Подсказка по учреждению
+      ledger_amount: Книга Sure
+      linked_to: "Привязана к %{account}."
+      linking_title: Привязка счёта
+      link_suggestion: Предложение по привязке
+      metadata_title: Метаданные выписки
+      no_suggestion: Предложение по счёту отсутствует.
+      opening_balance: Начальный баланс
+      period_end_on: Конец периода
+      period_start_on: Начало периода
+      reconciliation_title: Сверка
+      reconciliation_unavailable: Добавьте период выписки и начальный или конечный баланс, а также убедитесь, что Sure имеет историю баланса за эти даты.
+      reject: Отклонить
+      save: Сохранить выписку
+      statement_amount: Выписка
+      suggested_account: "Предлагаемый счёт: %{account} (достоверность %{confidence})."
+      title: Выписка
+      unlink: Отвязать
+      unmatched_account: Непривязанные входящие
+      unknown_value: Неизвестно
+    status:
+      linked: Привязана
+      rejected: Отклонена
+      unmatched: Не привязана
+    table:
+      account: Счёт
+      actions: Действия
+      download: Скачать
+      file: Файл
+      link_suggestion: Предложение по привязке
+      period: Период
+      reconciliation: Сверка
+      reject: Отклонить предложение
+      suggestion: Предложение
+      unlink: Отвязать
+      view: Просмотр
+    unlink:
+      success: Выписка возвращена в непривязанные входящие.
+    update:
+      success: Выписка обновлена.

@@ -1,0 +1,8 @@
+---
+ru:
+  activerecord:
+    errors:
+      models:
+        category_import:
+          own_parent: "Категория «%{name}» не может быть родителем самой себя"
+          missing_columns: "Отсутствуют обязательные столбцы: %{columns}"

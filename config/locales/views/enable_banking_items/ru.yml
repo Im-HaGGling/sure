@@ -1,0 +1,118 @@
+---
+ru:
+  enable_banking_items:
+    errors:
+      api_error: "Произошла ошибка связи с банком."
+      network_unreachable: "Банковский сервис временно недоступен. Пожалуйста, попробуйте позже."
+      session_invalid: "Сессия истекла. Пожалуйста, повторно подключите ваш банк."
+      unexpected: "Во время синхронизации произошла непредвиденная ошибка."
+    authorize:
+      authorization_failed: "Не удалось инициировать авторизацию: %{message}"
+      bank_required: Пожалуйста, выберите банк.
+      decoupled_not_supported: Этот банк использует метод аутентификации через отдельное устройство, который пока не поддерживается. Пожалуйста, добавьте этот счёт вручную.
+      invalid_redirect: Полученный URL авторизации недействителен. Пожалуйста, попробуйте снова.
+      redirect_uri_not_allowed: "Перенаправление не разрешено. Пожалуйста, настройте `%{callback_url}` в настройках вашего приложения Enable Banking."
+      unexpected_error: Произошла непредвиденная ошибка. Пожалуйста, попробуйте снова.
+    callback:
+      authorization_error: Авторизация не удалась
+      invalid_callback: Недействительные параметры обратного вызова.
+      item_not_found: Подключение не найдено.
+      session_failed: Не удалось завершить авторизацию
+      success: Успешное подключение к банку. Ваши счета синхронизируются.
+      unexpected_error: Произошла непредвиденная ошибка. Пожалуйста, попробуйте снова.
+    complete_account_setup:
+      all_skipped: Все счета были пропущены. Вы можете настроить их позже на странице счетов.
+      no_accounts: Нет доступных счетов для настройки.
+      success: "Успешно создано %{count} счетов!"
+    create:
+      success: Настройка Enable Banking выполнена успешно.
+    destroy:
+      success: Подключение Enable Banking поставлено в очередь на удаление.
+    link_accounts:
+      already_linked: Выбранные счета уже привязаны.
+      link_failed: Не удалось привязать счета
+      no_accounts_selected: Счета не выбраны.
+      no_session: "Нет активного подключения Enable Banking. Пожалуйста, сначала подключитесь к банку."
+      success: "Успешно привязано %{count} счетов."
+    link_existing_account:
+      success: Счёт успешно привязан к Enable Banking
+      errors:
+        only_manual: Привязывать можно только счета, добавленные вручную
+        invalid_enable_banking_account: Выбран недействительный счёт Enable Banking
+    enable_banking_item:
+      deletion_in_progress: Удаление выполняется
+      provider_name: Enable Banking
+      syncing: Синхронизация...
+      reconnect: Переподключить
+      last_synced: Последняя синхронизация %{time} назад
+      never_synced: Никогда не синхронизировалось
+      update: Обновить
+      delete: Удалить
+      setup_needed: Требуется настройка
+      setup_needed_description:
+        one: "1 счёт, импортированный из Enable Banking, требует настройки"
+        few: "%{count} счёта, импортированных из Enable Banking, требуют настройки"
+        many: "%{count} счетов, импортированных из Enable Banking, требуют настройки"
+        other: "%{count} счетов, импортированных из Enable Banking, требуют настройки"
+      set_up_accounts: Настроить счета
+      no_accounts_found: Счета не найдены
+      no_accounts_found_description: Счета из Enable Banking не найдены. Попробуйте синхронизироваться снова.
+    select_existing_account:
+      title: Привязать счёт Enable Banking
+      all_linked: Все счета Enable Banking уже привязаны.
+      try_after_sync: Если вы только что подключились или выполнили синхронизацию, попробуйте снова после её завершения.
+      unlink_to_move: Чтобы привязать другой счёт, сначала отвяжите его через меню действий.
+      balance: Баланс
+      link: Привязать
+      cancel: Отмена
+    setup_accounts:
+      title: Настройте ваши счета Enable Banking
+      header_subtitle: Выберите правильные типы счетов для импортированных счетов
+      choose_account_type: "Выберите правильный тип счёта для каждого счёта Enable Banking:"
+      historical_data_range: "Диапазон исторических данных:"
+      sync_start_date_label: "Начать синхронизацию транзакций с:"
+      sync_start_date_help: Выберите, как далеко назад вы хотите синхронизировать историю транзакций. Доступно не более 2 лет истории.
+      account_type_label: "Тип счёта:"
+      balance: Баланс
+      create_accounts: Создать счета
+      creating_accounts: Создание счетов...
+      cancel: Отмена
+    new:
+      link_enable_banking_title: Подключить Enable Banking
+      session_expired: Сессия истекла — требуется повторная авторизация
+      connected_bank: Подключённый банк
+      session_expires: "Сессия истекает"
+      unknown: Неизвестно
+      connection: Подключение
+      configured: Настроено
+      ready_to_connect: Готово к подключению банка
+      sync: Синхронизировать
+      reconnect: Переподключить
+      connect_bank: Подключить банк
+      remove_confirm: Вы уверены, что хотите удалить это подключение?
+      remove: Удалить
+      add_connection: Добавить подключение
+      not_configured: Подключение Enable Banking не настроено
+      not_configured_description: "Прежде чем привязывать счета Enable Banking, необходимо настроить подключение Enable Banking."
+      setup_steps_title: "Шаги настройки:"
+      setup_step_1_html: "Перейдите в <strong>Настройки → Провайдеры</strong>"
+      setup_step_2_html: "Найдите раздел <strong>Enable Banking</strong>"
+      setup_step_3: Введите учётные данные Enable Banking
+      setup_step_4: Вернитесь сюда, чтобы привязать ваши счета
+      go_to_provider_settings: Перейти в настройки провайдера
+    reauthorize:
+      invalid_redirect: Полученный URL авторизации недействителен. Пожалуйста, попробуйте снова.
+      reauthorization_failed: Повторная авторизация не удалась
+    select_bank:
+      beta_label: Бета
+      cancel: Отмена
+      check_country: Пожалуйста, проверьте настройки кода страны.
+      credentials_required: Пожалуйста, сначала настройте учётные данные Enable Banking.
+      description: Выберите банк, который вы хотите подключить к вашим счетам.
+      no_banks: Для этой страны/региона нет доступных банков.
+      no_search_results: Ни один банк не соответствует вашему запросу.
+      search_label: Найдите ваш банк
+      search_placeholder: Найдите ваш банк...
+      title: Выберите ваш банк
+    update:
+      success: Конфигурация Enable Banking обновлена.

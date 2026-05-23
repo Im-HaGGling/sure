@@ -1,0 +1,25 @@
+---
+ru:
+  impersonation_sessions:
+    approve:
+      success: Запрос одобрен
+    complete:
+      success: Сессия завершена
+    create:
+      success: Запрос отправлен пользователю. Ожидание подтверждения.
+    join:
+      success: Сессия присоединена
+    leave:
+      success: Сессия покинута
+    reject:
+      success: Запрос отклонён
+    super_admin_bar:
+      super_admin: Суперадминистратор
+      jobs: Задачи
+      impersonating: Олицетворение
+      leave: Покинуть
+      terminate: Завершить
+      join_a_session: Присоединиться к сессии
+      join: Присоединиться
+      uuid_placeholder: UUID
+      request_impersonation: Запросить олицетворение

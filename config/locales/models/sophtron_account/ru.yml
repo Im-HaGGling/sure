@@ -1,0 +1,7 @@
+---
+ru:
+  activerecord:
+    errors:
+      models:
+        sophtron_account:
+          no_balance: "Аккаунт Sophtron должен иметь текущий или доступный баланс"

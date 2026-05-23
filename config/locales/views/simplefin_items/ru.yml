@@ -1,0 +1,175 @@
+---
+ru:
+  simplefin_items:
+    new:
+      title: Подключить SimpleFIN
+      setup_token: Токен настройки
+      setup_token_placeholder: вставьте токен настройки SimpleFIN
+      connect: Подключить
+      cancel: Отмена
+    create:
+      success: Подключение SimpleFIN успешно добавлено! Ваши счета появятся в ближайшее время по мере синхронизации в фоновом режиме.
+      errors:
+        blank_token: Пожалуйста, введите токен настройки SimpleFIN.
+        invalid_token: Недействительный токен настройки. Убедитесь, что вы скопировали полный токен из SimpleFIN Bridge.
+        token_compromised: Токен настройки может быть скомпрометирован, истёк или уже использован. Пожалуйста, создайте новый.
+        create_failed: "Не удалось подключиться: %{message}"
+        unexpected: Произошла непредвиденная ошибка. Пожалуйста, повторите попытку.
+    destroy:
+      success: Подключение SimpleFIN будет удалено
+    update:
+      success: Подключение SimpleFIN успешно обновлено! Ваши счета переподключаются.
+      errors:
+        blank_token: Пожалуйста, введите токен настройки SimpleFIN.
+        invalid_token: Недействительный токен настройки. Убедитесь, что вы скопировали полный токен из SimpleFIN Bridge.
+        token_compromised: Токен настройки может быть скомпрометирован, истёк или уже использован. Пожалуйста, создайте новый.
+        update_failed: "Не удалось обновить подключение: %{message}"
+        unexpected: Произошла непредвиденная ошибка. Пожалуйста, повторите попытку.
+    edit:
+      setup_token:
+        label: "Токен настройки SimpleFIN:"
+        placeholder: "Вставьте токен настройки SimpleFIN здесь..."
+        help_text: "Токен должен быть длинной строкой, начинающейся с букв и цифр"
+      title: Обновить подключение SimpleFin
+      header_subtitle: Получите новый токен настройки для повторного подключения вашего аккаунта SimpleFIN
+      connection_needs_update: "Ваше подключение SimpleFIN требует обновления:"
+      step_1_html: "Посетите <a href=\"https://bridge.simplefin.org/simplefin/create\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-link hover:text-link underline\">SimpleFIN Bridge</a>, чтобы создать новый токен настройки"
+      step_2: Скопируйте токен и вставьте его ниже
+      step_3: "Нажмите «Обновить», чтобы восстановить доступ"
+      update: Обновить
+      cancel: Отмена
+    setup_accounts:
+      title: Настройка счетов SimpleFin
+      header_subtitle: Выберите правильные типы счетов для импортированных счетов
+      choose_account_type: "Выберите правильный тип счёта для каждого счёта SimpleFin:"
+      account_type_checking_savings: Текущий или сберегательный
+      account_type_checking_savings_desc: Обычные банковские счета
+      account_type_credit_card: Кредитная карта
+      account_type_credit_card_desc: Счета кредитных карт
+      account_type_investment: Инвестиции
+      account_type_investment_desc: "Брокерские счета, 401(k), IRA"
+      account_type_loan: Кредит или ипотека
+      account_type_loan_desc: Долговые счета
+      account_type_other_asset: Прочие активы
+      account_type_other_asset_desc: Всё остальное
+      transaction_history_title: "История транзакций:"
+      transaction_history_description_html: "SimpleFin обычно предоставляет <strong>60–90 дней</strong> истории транзакций в зависимости от вашего банка. После первоначальной настройки новые транзакции будут синхронизироваться автоматически. Доступность исторических данных зависит от учреждения и типа счёта."
+      account_type_label: "Тип счёта:"
+      create_accounts: Создать счета
+      creating_accounts: Создание счетов...
+      cancel: Отмена
+      account_card:
+        balance: "Баланс"
+      activity:
+        recent:
+          one: "%{count} транзакция • последняя %{when}"
+          few: "%{count} транзакции • последняя %{when}"
+          many: "%{count} транзакций • последняя %{when}"
+          other: "%{count} транзакций • последняя %{when}"
+        dormant: "Нет активности за %{days} дн."
+        empty: "Транзакции ещё не импортированы"
+        likely_closed: "Нет недавней активности и нулевой баланс — возможно, карта закрыта или заменена"
+        today: "сегодня"
+        yesterday: "вчера"
+        days_ago:
+          one: "%{count} день назад"
+          few: "%{count} дня назад"
+          many: "%{count} дней назад"
+          other: "%{count} дней назад"
+      stale_accounts:
+        title: "Счета, более не доступные в SimpleFIN"
+        description: "Эти счета существуют в вашей базе данных, но больше не предоставляются SimpleFIN. Это может произойти при изменении конфигурации счетов на стороне провайдера."
+        action_prompt: "Что вы хотите сделать?"
+        action_delete: "Удалить счёт и все транзакции"
+        action_move: "Переместить транзакции в:"
+        action_skip: "Пропустить пока"
+        transaction_count:
+          one: "%{count} транзакция"
+          few: "%{count} транзакции"
+          many: "%{count} транзакций"
+          other: "%{count} транзакций"
+    complete_account_setup:
+      all_skipped: "Все счета были пропущены. Ни один счёт не создан."
+      no_accounts: "Нет счетов для настройки."
+      success:
+        one: "Успешно создан %{count} счёт SimpleFIN! Ваши транзакции и активы импортируются в фоновом режиме."
+        few: "Успешно создано %{count} счёта SimpleFIN! Ваши транзакции и активы импортируются в фоновом режиме."
+        many: "Успешно создано %{count} счетов SimpleFIN! Ваши транзакции и активы импортируются в фоновом режиме."
+        other: "Успешно создано %{count} счетов SimpleFIN! Ваши транзакции и активы импортируются в фоновом режиме."
+      stale_accounts_processed: "Устаревшие счета: %{deleted} удалено, %{moved} перемещено."
+      stale_accounts_errors:
+        one: "%{count} операция с устаревшим счётом завершилась ошибкой. Проверьте журналы для подробностей."
+        few: "%{count} операции с устаревшими счетами завершились ошибкой. Проверьте журналы для подробностей."
+        many: "%{count} операций с устаревшими счетами завершились ошибкой. Проверьте журналы для подробностей."
+        other: "%{count} операций с устаревшими счетами завершились ошибкой. Проверьте журналы для подробностей."
+    simplefin_item:
+      add_new: Добавить новое подключение
+      confirm_accept: Удалить подключение
+      confirm_body: Это безвозвратно удалит все счета в этой группе и все связанные данные.
+      confirm_title: Удалить подключение SimpleFIN?
+      delete: Удалить
+      deletion_in_progress: "(удаление выполняется...)"
+      error: Произошла ошибка при синхронизации данных
+      no_accounts_description: У этого подключения ещё нет синхронизированных счетов.
+      no_accounts_title: Счета не найдены
+      requires_update: Переподключить
+      setup_needed: Новые счета готовы к настройке
+      setup_description: Выберите типы счетов для недавно импортированных счетов SimpleFIN.
+      setup_action: Настроить новые счета
+      setup_accounts_menu: Настроить счета
+      more_accounts_available:
+        one: "%{count} счёт доступен для настройки"
+        few: "%{count} счёта доступно для настройки"
+        many: "%{count} счетов доступно для настройки"
+        other: "%{count} счетов доступно для настройки"
+      accounts_skipped_tooltip: "Некоторые счета были пропущены из-за ошибок во время синхронизации"
+      accounts_skipped_label: "Пропущено: %{count}"
+      rate_limited_ago: "Ограничение запросов (%{time} назад)"
+      rate_limited_recently: "Недавнее ограничение запросов"
+      status: Последняя синхронизация %{timestamp} назад
+      status_never: Никогда не синхронизировался
+      status_with_summary: "Последняя синхронизация %{timestamp} назад • %{summary}"
+      syncing: Синхронизация...
+      update: Обновить
+      stale_pending_note: "(исключено из бюджетов)"
+      stale_pending_accounts: "в: %{accounts}"
+      reconciled_details_note: "(см. сводку синхронизации для подробностей)"
+      duplicate_accounts_skipped: "Некоторые счета были пропущены как дубликаты — используйте «Связать существующие счета» для объединения."
+    select_existing_account:
+      title: "Связать %{account_name} с SimpleFIN"
+      description: Выберите счёт SimpleFIN для привязки к существующему счёту
+      cancel: Отмена
+      link_account: Привязать счёт
+      no_accounts_found: "Счета SimpleFIN для этого %{moniker} не найдены."
+      wait_for_sync: Если вы только что подключились или выполнили синхронизацию, повторите попытку после её завершения.
+      unlink_to_move: Чтобы переместить привязку, сначала отвяжите её через меню действий счёта.
+      all_accounts_already_linked: Все счета SimpleFIN, похоже, уже привязаны.
+      currently_linked_to: "Сейчас привязан к: %{account_name}"
+
+    link_existing_account:
+      success: Счёт успешно привязан к SimpleFIN
+      errors:
+        only_manual: Привязывать можно только счета, добавленные вручную
+        different_provider: Этот счёт привязан к другому провайдеру. Сначала отвяжите его от того провайдера, затем привяжите к SimpleFIN.
+        invalid_simplefin_account: Выбран недействительный счёт SimpleFIN
+    dismiss_replacement_suggestion:
+      dismissed: Предложение о замене отклонено
+    replacement_prompt:
+      title: "Ваша карта %{institution} могла быть заменена"
+      description: "«%{account_name}» привязан к «%{old_name}», у которого не было недавней активности и нулевой баланс. Новая карта «%{new_name}» сейчас активна в том же учреждении. Перепривяжите счёт, чтобы сохранить историю."
+      relink: Перепривязать к новой карте
+      confirm_title: Перепривязать к новой карте?
+      confirm_body: "«%{account_name}» будет привязан к «%{new_name}». История транзакций сохранится; будущие транзакции будут поступать с новой карты."
+      dismiss_aria: Отклонить предложение о замене
+    reconciled_status:
+      message:
+        one: "%{count} дублирующаяся ожидающая транзакция сверена"
+        few: "%{count} дублирующиеся ожидающие транзакции сверены"
+        many: "%{count} дублирующихся ожидающих транзакций сверено"
+        other: "%{count} дублирующихся ожидающих транзакций сверено"
+    stale_pending_status:
+      message:
+        one: "%{count} ожидающая транзакция старше %{days} дней"
+        few: "%{count} ожидающие транзакции старше %{days} дней"
+        many: "%{count} ожидающих транзакций старше %{days} дней"
+        other: "%{count} ожидающих транзакций старше %{days} дней"

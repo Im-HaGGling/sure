@@ -1,0 +1,83 @@
+---
+ru:
+  binance_items:
+    create:
+      default_name: Binance
+      success: Успешно подключено к Binance! Ваш счёт синхронизируется.
+    update:
+      success: Конфигурация Binance успешно обновлена.
+    destroy:
+      success: Подключение к Binance запланировано для удаления.
+    setup_accounts:
+      title: Импортировать счёт Binance
+      subtitle: Выберите портфели для отслеживания
+      instructions: Выберите портфели Binance, которые хотите импортировать. Отображаются только портфели с балансом.
+      no_accounts: Все счета уже импортированы.
+      accounts_count:
+        one: "%{count} счёт доступен"
+        few: "%{count} счёта доступно"
+        many: "%{count} счетов доступно"
+        other: "%{count} счетов доступно"
+      select_all: Выбрать все
+      import_selected: Импортировать выбранные
+      cancel: Отмена
+      creating: Импортирование...
+    complete_account_setup:
+      success:
+        one: "Импортирован %{count} счёт"
+        few: "Импортировано %{count} счёта"
+        many: "Импортировано %{count} счетов"
+        other: "Импортировано %{count} счетов"
+      none_selected: Счета не выбраны
+      no_accounts: Нет счетов для импорта
+    binance_item:
+      provider_name: Binance
+      syncing: Синхронизация...
+      reconnect: Требуется обновление учётных данных
+      deletion_in_progress: Удаление...
+      sync_status:
+        no_accounts: Счета не найдены
+        all_synced:
+          one: "%{count} счёт синхронизирован"
+          few: "%{count} счёта синхронизировано"
+          many: "%{count} счетов синхронизировано"
+          other: "%{count} счетов синхронизировано"
+        partial_sync: "%{linked_count} синхронизировано, %{unlinked_count} требуют настройки"
+      status: "Последняя синхронизация %{timestamp} назад"
+      status_with_summary: "Последняя синхронизация %{timestamp} назад - %{summary}"
+      status_never: Никогда не синхронизировалось
+      update_credentials: Обновить учётные данные
+      delete: Удалить
+      no_accounts_title: Счета не найдены
+      no_accounts_message: Ваш портфель Binance появится здесь после синхронизации.
+      setup_needed: Счёт готов к импорту
+      setup_description: Выберите портфели Binance, которые хотите отслеживать.
+      setup_action: Импортировать счёт
+      import_accounts_menu: Импортировать счёт
+      stale_rate_warning: "Баланс является приблизительным — точный обменный курс за %{date} был недоступен. Будет обновлено при следующей синхронизации."
+    select_existing_account:
+      title: Привязать счёт Binance
+      no_accounts_found: Счета Binance не найдены.
+      wait_for_sync: Дождитесь завершения синхронизации Binance
+      check_provider_health: Проверьте правильность ваших API-ключей Binance
+      currently_linked_to: "Текущая привязка: %{account_name}"
+      link: Привязать
+      cancel: Отмена
+    link_existing_account:
+      success: Счёт успешно привязан к Binance
+      errors:
+        only_manual: К Binance можно привязывать только ручные счета
+        invalid_binance_account: Недействительный счёт Binance
+  binance_item:
+    syncer:
+      checking_credentials: Проверка учётных данных...
+      credentials_invalid: Недействительные API-ключи. Пожалуйста, проверьте ваш API-ключ и секрет.
+      importing_accounts: Импорт счетов из Binance...
+      checking_configuration: Проверка конфигурации счёта...
+      accounts_need_setup:
+        one: "%{count} счёт требует настройки"
+        few: "%{count} счёта требуют настройки"
+        many: "%{count} счетов требуют настройки"
+        other: "%{count} счетов требуют настройки"
+      processing_accounts: Обработка данных счёта...
+      calculating_balances: Расчёт балансов...

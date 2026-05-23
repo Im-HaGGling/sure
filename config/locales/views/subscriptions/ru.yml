@@ -1,0 +1,24 @@
+---
+ru:
+  subscriptions:
+    self_hosted_alert: "%{product_name} недоступен в режиме самостоятельного размещения."
+    upgrade:
+      already_contributing: Вы уже поддерживаете проект. Спасибо!
+      page_title: "Обновление"
+      account_settings: "Настройки аккаунта"
+      sign_out: "Выйти"
+      contribute_and_support_sure: "Поддержите Sure"
+      cta: "Продолжайте поддерживать развитие этого проекта!"
+      header:
+        support: "Поддержать"
+        sure: "Sure"
+        today: "сегодня"
+      redirect_to_stripe: "На следующем шаге вы будете перенаправлены на Stripe для обработки платежа."
+      trialing: "Ваши данные будут удалены через %{days} дн."
+      trial_over: "Пробный период завершён"
+    create:
+      welcome: "Добро пожаловать в Sure!"
+      trial_already_used: "Вы уже начали или завершили пробный период. Пожалуйста, оформите подписку для продолжения."
+    success:
+      welcome_with_contribution: "Добро пожаловать в Sure! Благодарим вас за поддержку."
+      contribution_failed: "При обработке вашего платежа возникла ошибка. Пожалуйста, попробуйте ещё раз."
