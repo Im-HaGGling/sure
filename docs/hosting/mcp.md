@@ -290,9 +290,37 @@ Configure Claude Desktop to use Sure's MCP server:
 3. Set the endpoint to `http://your-server:8889` (if using Pipelock) or `http://your-server:3000/mcp`
 4. Add the authorization header: `Authorization: Bearer your-secret-token`
 
+### Stdio-only clients (mcp-remote bridge)
+
+Some MCP clients (including current Claude Desktop builds) only speak the
+**stdio** transport and launch a local command rather than calling an HTTP URL
+directly. For those clients, bridge to Sure's HTTP endpoint with
+[`mcp-remote`](https://www.npmjs.com/package/mcp-remote):
+
+```json
+{
+  "mcpServers": {
+    "sure": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://your-sure-instance/mcp",
+        "--header",
+        "Authorization: Bearer your-secret-token"
+      ]
+    }
+  }
+}
+```
+
+Point the URL at Sure's `/mcp` endpoint (or the Pipelock proxy on port 8889 if
+you run it). The bridge translates the client's stdio messages into HTTP POST
+requests with the Bearer header.
+
 ### Custom Agents
 
-Any AI agent that supports JSON-RPC 2.0 can connect to the MCP endpoint. The agent should:
+Any AI agent that supports JSON-RPC 2.0 over HTTP can connect to the MCP
+endpoint directly (no bridge needed). The agent should:
 
 1. Send a POST request to `/mcp`
 2. Include the `Authorization: Bearer <token>` header

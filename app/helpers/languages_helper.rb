@@ -168,7 +168,8 @@ module LanguagesHelper
     "zh-CN", # Chinese (Simplified)
     "zh-TW",  # Chinese (Traditional)
     "nl",   # Dutch
-    "hu"   # Hungarian
+    "hu",   # Hungarian
+    "ru"   # Russian
   ].freeze
 
   COUNTRY_MAPPING = {
